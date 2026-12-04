@@ -1,5 +1,256 @@
 [
  {
+  "addr": "3244 NW 114th Ter, Coral Springs, FL 33065",
+  "city": "Coral Springs",
+  "county": "Broward",
+  "wholesale": 559900,
+  "arv": "",
+  "specs": [
+   "4 Beds / 3.5 Baths, 2,481 Sq Ft (11,875 Sq Ft Lot)",
+   "CBS Pool Home, Screened-In Pool, 2-Car Garage, Roof 2001, A/C 2002, Needs"
+  ],
+  "source": "Shark",
+  "ask": 584900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/3244-nw-114th-ter-coral-springs-fl-33065.jpg"
+ },
+ {
+  "addr": "6601 SW 6th St, Pembroke Pines, FL 33023",
+  "city": "Pembroke Pines",
+  "county": "Broward",
+  "wholesale": 219900,
+  "arv": "",
+  "specs": [
+   "2 Beds / 1 Bath, 572 Sq Ft",
+   "CBS Single Family Home, Cosmetic Work Noted, Vacant at Closing"
+  ],
+  "source": "Shark",
+  "ask": 244900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6601-sw-6th-st-pembroke-pines-fl-33023.jpg"
+ },
+ {
+  "addr": "19 Ct, North Lauderdale, FL 33068",
+  "city": "North Lauderdale",
+  "county": "Broward",
+  "wholesale": 309500,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2.5 Baths, 1,568 Sq Ft",
+   "CBS Townhome, Built 2007, Central A/C, Recently Appraised at $338,000"
+  ],
+  "source": "Shark",
+  "ask": 334500,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/19-ct-north-lauderdale-fl-33068.jpg"
+ },
+ {
+  "addr": "212 SE 5th St, Dania Beach, FL 33004",
+  "city": "Dania Beach",
+  "county": "Broward",
+  "wholesale": 170000,
+  "arv": "",
+  "specs": [
+   "Vacant Land (8,142 Sq Ft)",
+   "Zoned RS-6000 (Single-Family Residential), No Utilities"
+  ],
+  "source": "Shark",
+  "ask": 195000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/212-se-5th-st-dania-beach-fl-33004.jpg"
+ },
+ {
+  "addr": "68th Ln, Margate, FL 33063",
+  "city": "Margate",
+  "county": "Broward",
+  "wholesale": 528000,
+  "arv": "",
+  "specs": [
+   "4 Beds / 3 Baths, 2,036 Sq Ft",
+   "CBS Waterfront Pool Home, 2-Car Garage, Roof 17 Yrs, A/C 7 Yrs, Vacant at"
+  ],
+  "source": "Shark",
+  "ask": 553000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/68th-ln-margate-fl-33063.jpg"
+ },
+ {
+  "addr": "92nd Ave, Tamarac, FL 33321",
+  "city": "Tamarac",
+  "county": "Broward",
+  "wholesale": 349000,
+  "arv": "",
+  "specs": [
+   "2 Beds / 2 Baths + Large Separate Den (Convertible to 3/2), 1,517 Sq Ft",
+   "2004 Barrel Tile Roof, Newer Kitchen w/ Granite Counters"
+  ],
+  "source": "Shark",
+  "ask": 374000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/92nd-ave-tamarac-fl-33321.jpg"
+ },
+ {
+  "addr": "251 SW 16th Street, Pompano Beach, FL 33060",
+  "city": "Pompano Beach",
+  "county": "Broward",
+  "wholesale": 409000,
+  "arv": "",
+  "specs": [
+   "4 Beds / 3 Baths, 2,249 Sq Ft",
+   "CBS Single Family Home, Cosmetic Rehab",
+   "2 Beds / 2 Baths + Florida Room, 1,370 Sq Ft (11,000 Sq Ft Lot)",
+   "CBS Pool Home, Dated but Clean Interior, Roof Needs Replacement, Vacant"
+  ],
+  "source": "Shark",
+  "ask": 434000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/251-sw-16th-street-pompano-beach-fl-33060.jpg"
+ },
+ {
+  "addr": "7028 Golf Pointe Circle, Tamarac, FL 33321",
+  "city": "Tamarac",
+  "county": "Broward",
+  "wholesale": 399000,
+  "arv": "",
+  "specs": [
+   "3 Beds / 3 Baths, 2,279 Sq Ft",
+   "CBS Lakefront Home, 2-Car Garage, Central A/C, Vaulted Ceilings,",
+   "2 Beds / 2 Baths, 1,650 Sq Ft",
+   "Condo (Zoned RMH-60), Garage Parking, HOA ~$1,600/Mo (All Current"
+  ],
+  "source": "Shark",
+  "ask": 424000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/7028-golf-pointe-circle-tamarac-fl-33321.jpg"
+ },
+ {
+  "addr": "5241 NE 15th Terrace, Pompano Beach, FL 33064",
+  "city": "Pompano Beach",
+  "county": "Broward",
+  "wholesale": 409900,
+  "arv": "520,000",
+  "specs": [
+   "4 Beds / 3 Baths, 1,117 Sq Ftc",
+   "CBS Single Family Pool Home, Private In-Ground Pool, Office & Family Room"
+  ],
+  "source": "Shark",
+  "ask": 434900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5241-ne-15th-terrace-pompano-beach-fl-33064.jpg"
+ },
+ {
+  "addr": "6013 Pierce Street, Hollywood, FL 33024",
+  "city": "Hollywood",
+  "county": "Broward",
+  "wholesale": 599900,
+  "arv": "",
+  "specs": [
+   "Duplex | 2 Units, 4 Beds / 3 Baths Total, 2,002 Sq Ft (13,995 Sq Ft Lot)",
+   "CBS Construction, Roof ~6\u201310 Yrs, Moderate Rehab Required, Unit 2 M2M"
+  ],
+  "source": "Shark",
+  "ask": 624900,
+  "img": ""
+ },
+ {
+  "addr": "XXX Arizona Avenue, Fort Lauderdale, FL 33312",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 379900,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2 Baths, 1,818 Sq Ft",
+   "Single Family Home, Roof 2023, Light Cosmetic Rehab / Clean but Dated,"
+  ],
+  "source": "Shark",
+  "ask": 404900,
+  "img": ""
+ },
+ {
+  "addr": "4118 N Circle Drive, Hollywood, FL 33021",
+  "city": "Hollywood",
+  "county": "Broward",
+  "wholesale": 531000,
+  "arv": "775,000",
+  "specs": [
+   "4 Beds / 2 Baths, 1,764 Sq Ft",
+   "Single Family Home (Hollywood Hills), Major Value-Add Opportunity"
+  ],
+  "source": "Shark",
+  "ask": 556000,
+  "img": ""
+ },
+ {
+  "addr": "2921 NW 8th Place, Fort Lauderdale, FL 33311",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 319900,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2 Baths, 1,480 Sq Ftd",
+   "CBS Construction, 2-Car Garage, Public Water",
+   "2 Beds / 2 Baths + Florida Room, 1,370 Sq Ft (11,000 Sq Ft Lot)",
+   "CBS Pool Home, Pool, Clean / Needs Updates, Vacant at Closing"
+  ],
+  "source": "Shark",
+  "ask": 344900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2921-nw-8th-place-fort-lauderdale-fl-33311.jpg"
+ },
+ {
+  "addr": "333 NW 17th Ct, Fort Lauderdale, FL 33311",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 169000,
+  "arv": "",
+  "specs": [
+   "2 Beds / 2 Baths, 975 Sq Ft",
+   "Canal Views, HOA ~$600/Mo (No Rental Restrictions - Verify"
+  ],
+  "source": "Shark",
+  "ask": 194000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/333-nw-17th-ct-fort-lauderdale-fl-33311.jpg"
+ },
+ {
+  "addr": "1755 NW 37th Street, Oakland Park, FL 33309",
+  "city": "Oakland Park",
+  "county": "Broward",
+  "wholesale": 399900,
+  "arv": "",
+  "specs": [
+   "2 Beds / 2 Baths, 1,209 Sq Ft",
+   "Pool Home, Screened Pool w/ Newer Enclosure, Impact Windows, Roof ~20"
+  ],
+  "source": "Shark",
+  "ask": 424900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1755-nw-37th-street-oakland-park-fl-33309.jpg"
+ },
+ {
+  "addr": "3000 NW 13th St, Fort Lauderdale, FL 33311",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 665000,
+  "arv": "75k",
+  "specs": [],
+  "source": "Investorlift",
+  "ask": 690000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/3000-nw-13th-st-fort-lauderdale-fl-33311.jpg"
+ },
+ {
+  "addr": "Vero Beach, FL 32960",
+  "city": "Vero Beach",
+  "county": "Brevard",
+  "wholesale": 265000,
+  "arv": "4k",
+  "specs": [],
+  "source": "Investorlift",
+  "ask": 290000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/vero-beach-fl-32960.jpg"
+ },
+ {
+  "addr": "209 Pineland St, Perry, FL 32348",
+  "city": "Perry",
+  "county": "Outros",
+  "wholesale": 190000,
+  "arv": "31k",
+  "specs": [
+   "4 Bed / 2 Bath \u00b7 2,108 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 215000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/209-pineland-st-perry-fl-32348.jpg"
+ },
+ {
   "addr": "16th St, Miami, FL 33155",
   "city": "Miami",
   "county": "Miami-Dade",
@@ -276,17 +527,6 @@
   "source": "Investorlift",
   "ask": 374000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/west-park-fl-33023.jpg"
- },
- {
-  "addr": "Vero Beach, FL 32960",
-  "city": "Vero Beach",
-  "county": "Brevard",
-  "wholesale": 265000,
-  "arv": "4k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 290000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/vero-beach-fl-32960.jpg"
  },
  {
   "addr": "Jacksonville, FL 32204",
@@ -741,22 +981,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/4165-nw-90th-ave-coral-springs-fl-33065.jpg"
  },
  {
-  "addr": "5961 NW 15th St, Sunrise, FL 33313",
-  "city": "Sunrise",
-  "county": "Broward",
-  "wholesale": 369000,
-  "arv": "",
-  "specs": [
-   "4 Bed / 3 Bath \u00b7 1,432 Sq Ft",
-   "Lot 6,004 Sq Ft",
-   "Pool",
-   "Cbs Construction"
-  ],
-  "source": "Jonathan",
-  "ask": 394000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5961-nw-15th-st-sunrise-fl-33313.jpg"
- },
- {
   "addr": "1450 SW 33rd St, Fort Lauderdale, FL 33315",
   "city": "Fort Lauderdale",
   "county": "Broward",
@@ -819,78 +1043,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/xx-harrison-st-hollywood-fl-33020.jpg"
  },
  {
-  "addr": "2921 NW 8th Place, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 319900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,480 Sq Ft",
-   "CBS Construction, 2-Car Garage, Public Water",
-   "2 Beds / 2 Baths + Florida Room, 1,370 Sq Ft (11,000 Sq Ft Lot)",
-   "CBS Pool Home, Pool, Clean / Needs Updates, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 344900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2921-nw-8th-place-fort-lauderdale-fl-33311.jpg"
- },
- {
-  "addr": "333 NW 17th Ct, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 169000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths, 975 Sq Ft",
-   "Canal Views, HOA ~$600/Mo (No Rental Restrictions - Verify"
-  ],
-  "source": "Shark",
-  "ask": 194000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/333-nw-17th-ct-fort-lauderdale-fl-33311.jpg"
- },
- {
-  "addr": "1755 NW 37th Street, Oakland Park, FL 33309",
-  "city": "Oakland Park",
-  "county": "Broward",
-  "wholesale": 399900,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths, 1,209 Sq Ft",
-   "Pool Home, Screened Pool w/ Newer Enclosure, Impact Windows, Roof ~20"
-  ],
-  "source": "Shark",
-  "ask": 424900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1755-nw-37th-street-oakland-park-fl-33309.jpg"
- },
- {
-  "addr": "5241 NE 15th Terrace, Pompano Beach, FL 33064",
-  "city": "Pompano Beach",
-  "county": "Broward",
-  "wholesale": 409900,
-  "arv": "520,000",
-  "specs": [
-   "4 Beds / 3 Baths, 1,117 Sq Ftc",
-   "CBS Single Family Pool Home, Private In-Ground Pool, Office & Family Room"
-  ],
-  "source": "Shark",
-  "ask": 434900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5241-ne-15th-terrace-pompano-beach-fl-33064.jpg"
- },
- {
-  "addr": "6013 Pierce Street, Hollywood, FL 33024",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 599900,
-  "arv": "",
-  "specs": [
-   "Duplex | 2 Units, 4 Beds / 3 Baths Total, 2,002 Sq Ft (13,995 Sq Ft Lot)",
-   "CBS Construction, Roof ~6\u201310 Yrs, Moderate Rehab Required, Unit 2 M2M"
-  ],
-  "source": "Shark",
-  "ask": 624900,
-  "img": ""
- },
- {
   "addr": "2703 W Orchard Circle, Davie, FL 33328",
   "city": "Davie",
   "county": "Broward",
@@ -917,50 +1069,6 @@
   "source": "Shark",
   "ask": 424900,
   "img": ""
- },
- {
-  "addr": "XXX Arizona Avenue, Fort Lauderdale, FL 33312",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 379900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,818 Sq Ft",
-   "Single Family Home, Roof 2023, Light Cosmetic Rehab / Clean but Dated,"
-  ],
-  "source": "Shark",
-  "ask": 404900,
-  "img": ""
- },
- {
-  "addr": "4118 N Circle Drive, Hollywood, FL 33021",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 531000,
-  "arv": "775,000",
-  "specs": [
-   "4 Beds / 2 Baths, 1,764 Sq Ft",
-   "Single Family Home (Hollywood Hills), Major Value-Add Opportunity"
-  ],
-  "source": "Shark",
-  "ask": 556000,
-  "img": ""
- },
- {
-  "addr": "XX Sunset Rd, Boynton Beach, FL 33435",
-  "city": "Boynton Beach",
-  "county": "Palm Beach",
-  "wholesale": 799900,
-  "arv": "1,500,000\u2013$1,650,000",
-  "specs": [
-   "2,603 Sq Ft",
-   "Lot 9,696 Sq Ft",
-   "Built 1964",
-   "Pool"
-  ],
-  "source": "Jonathan",
-  "ask": 829900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/xx-sunset-rd-boynton-beach-fl-33435.jpg"
  },
  {
   "addr": "9596 Richmond Cir, Boca Raton, FL 33434",
@@ -1131,21 +1239,6 @@
   "source": "Jonathan",
   "ask": 288000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2026-port-st-lucie-fl-34983.jpg"
- },
- {
-  "addr": "XX Doris Dr, Fort Pierce, FL 34951",
-  "city": "Fort Pierce",
-  "county": "St. Lucie",
-  "wholesale": 197500,
-  "arv": "310,000",
-  "specs": [
-   "3 Bed / 2 Bath \u00b7 1,640 Sq Ft",
-   "Lot 13,130 Sq Ft",
-   "Built 1977"
-  ],
-  "source": "Jonathan",
-  "ask": 222500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/xx-doris-dr-fort-pierce-fl-34951.jpg"
  },
  {
   "addr": "XXXXX N 15th St, Fort Pierce, FL 34950",
