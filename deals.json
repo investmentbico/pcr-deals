@@ -1,47 +1,5 @@
 [
  {
-  "addr": "12450 NW 13th Ave, North Miami, FL 33167",
-  "city": "North Miami",
-  "county": "Miami-Dade",
-  "wholesale": 342500,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath, 720 Sq Ft (8,740 Sq Ft Oversized Lot)",
-   "Built 1949, Single Family Home (Sunkist Grove), Full Renovation"
-  ],
-  "source": "Shark",
-  "ask": 367500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/12450-nw-13th-ave-north-miami-fl-33167.jpg"
- },
- {
-  "addr": "733 W 35th St, Hialeah, FL 33012",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 484900,
-  "arv": "640,000",
-  "specs": [
-   "4 Beds / 1 Bath, 1,376 Sq Ft (6,750 Sq Ft Lot)",
-   "Built 1956, CBS Construction, Cosmetic Rehab Needed, Family Room,"
-  ],
-  "source": "Shark",
-  "ask": 509900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/733-w-35th-st-hialeah-fl-33012.jpg"
- },
- {
-  "addr": "768 SW 5th Ter, Florida City, FL 33034",
-  "city": "Florida City",
-  "county": "Miami-Dade",
-  "wholesale": 325000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,211 Sq Ft",
-   "Concrete Block Construction, Good Overall Condition, Renovation Needed"
-  ],
-  "source": "Shark",
-  "ask": 350000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/768-sw-5th-ter-florida-city-fl-33034.jpg"
- },
- {
   "addr": "555 NW 9th St, Florida City, FL 33034",
   "city": "Florida City",
   "county": "Miami-Dade",
@@ -68,6 +26,20 @@
   "source": "Shark",
   "ask": 444999,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2110-nw-131st-st-miami-fl-33167.jpg"
+ },
+ {
+  "addr": "733 W 35th St, Hialeah, FL 33012",
+  "city": "Hialeah",
+  "county": "Miami-Dade",
+  "wholesale": 467900,
+  "arv": "640,000",
+  "specs": [
+   "4 Beds / 1 Bath (Potential 2nd Bath), 1,376 Sq Ft",
+   "CBS Single Family Home, Cosmetic Renovations Needed, Spacious Family"
+  ],
+  "source": "Shark",
+  "ask": 492900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/733-w-35th-st-hialeah-fl-33012.jpg"
  },
  {
   "addr": "2755 NW 164th Terrace, Miami Gardens, FL 33054",
@@ -236,6 +208,20 @@
   "source": "Shark",
   "ask": 622000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/16th-st-miami-fl-33155.jpg"
+ },
+ {
+  "addr": "768 SW 5th Ter, Florida City, FL",
+  "city": "Florida City",
+  "county": "Miami-Dade",
+  "wholesale": 320000,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2 Baths, 1,211 Sq Ft",
+   "Rehab Special (Needs Work)"
+  ],
+  "source": "Shark",
+  "ask": 345000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/768-sw-5th-ter-florida-city-fl.jpg"
  },
  {
   "addr": "18210 NW 5th Ave, Miami Gardens, FL 33169",
@@ -502,6 +488,20 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/17961-nw-5th-ave-miami-gardens-fl-33169.jpg"
  },
  {
+  "addr": "12450 NW 13th Ave, North Miami, FL 33167",
+  "city": "North Miami",
+  "county": "Miami-Dade",
+  "wholesale": 334900,
+  "arv": "",
+  "specs": [
+   "2 Beds / 1 Bath, 720 Sq Ft",
+   "Single Family Home"
+  ],
+  "source": "Shark",
+  "ask": 359900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/12450-nw-13th-ave-north-miami-fl-33167.jpg"
+ },
+ {
   "addr": "508 W 1st Ave, Hialeah, FL 33010",
   "city": "Hialeah",
   "county": "Miami-Dade",
@@ -639,6 +639,19 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2133x-sw-87th-pl-cutler-bay-fl-33189.jpg"
  },
  {
+  "addr": "Florida City, FL 33034",
+  "city": "Florida City",
+  "county": "Miami-Dade",
+  "wholesale": 198000,
+  "arv": "299k",
+  "specs": [
+   "2 Bed / 1 Bath · 782 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 223000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/florida-city-fl-33034.jpg"
+ },
+ {
   "addr": "9834 SW 222nd St, Cutler Bay, FL 33190",
   "city": "Cutler Bay",
   "county": "Miami-Dade",
@@ -709,6 +722,20 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/4920-w-broward-blvd-plantation-fl-33317.jpg"
  },
  {
+  "addr": "8941 NW 24th Ct, Sunrise, FL 33322",
+  "city": "Sunrise",
+  "county": "Broward",
+  "wholesale": 459900,
+  "arv": "650,000",
+  "specs": [
+   "4 Beds / 1 Bath, 1,819 Sq Ft",
+   "Single Family Home, Est. Rent $4,250/Mo"
+  ],
+  "source": "Shark",
+  "ask": 484900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8941-nw-24th-ct-sunrise-fl-33322.jpg"
+ },
+ {
   "addr": "4331 SW 32nd Ct, West Park, FL 33023",
   "city": "West Park",
   "county": "Broward",
@@ -722,34 +749,6 @@
   "source": "Shark",
   "ask": 364000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/4331-sw-32nd-ct-west-park-fl-33023.jpg"
- },
- {
-  "addr": "606 Columbus Pkwy, Hollywood, FL 33021",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 480000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths Total (Main House [2/1] + Guest House [2/1]), 1,412 Sq",
-   "Built 1954, 2 Separate Homes on One Lot, Detached Garage (Potential"
-  ],
-  "source": "Shark",
-  "ask": 505000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/606-columbus-pkwy-hollywood-fl-33021.jpg"
- },
- {
-  "addr": "8941 NW 24th Ct, Sunrise, FL 33322",
-  "city": "Sunrise",
-  "county": "Broward",
-  "wholesale": 459900,
-  "arv": "650,000",
-  "specs": [
-   "4 Beds / 1 Bath, 1,819 Sq Ft",
-   "Single Family Home, Est. Rent $4,250/Mo"
-  ],
-  "source": "Shark",
-  "ask": 484900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8941-nw-24th-ct-sunrise-fl-33322.jpg"
  },
  {
   "addr": "6601 SW 6th St, Pembroke Pines, FL 33023",
@@ -1107,6 +1106,20 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2809-ne-9th-ave-wilton-manors-fl-33334.jpg"
  },
  {
+  "addr": "606 Columbus Pkwy, Hollywood, FL 33021",
+  "city": "Hollywood",
+  "county": "Broward",
+  "wholesale": 469900,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2 Baths, 1,412 Sq Ft",
+   "Single Family Home, Potential Market Rent $5,000/Mo"
+  ],
+  "source": "Shark",
+  "ask": 494900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/606-columbus-pkwy-hollywood-fl-33021.jpg"
+ },
+ {
   "addr": "10651 SW 27th St, Davie, FL 33328",
   "city": "Davie",
   "county": "Broward",
@@ -1348,50 +1361,6 @@
   "source": "Shark",
   "ask": 374000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/92nd-ave-tamarac-fl-33321.jpg"
- },
- {
-  "addr": "1755 NW 37th St, Oakland Park, FL 33309",
-  "city": "Oakland Park",
-  "county": "Broward",
-  "wholesale": 419900,
-  "arv": "560,000",
-  "specs": [
-   "2 Beds / 2 Baths, 1,209 Sq Ft (6,000 Sq Ft Lot)",
-   "Built 1971, Single Family Canal-Front Pool Home (Royal Palm Acres),"
-  ],
-  "source": "Shark",
-  "ask": 444900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1755-nw-37th-st-oakland-park-fl-33309.jpg"
- },
- {
-  "addr": "2921 NW 8th Place, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 319900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,480 Sq Ft",
-   "CBS Construction, 2-Car Garage, Public Water",
-   "2 Beds / 2 Baths + Florida Room, 1,370 Sq Ft (11,000 Sq Ft Lot)",
-   "CBS Pool Home, Pool, Clean / Needs Updates, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 344900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2921-nw-8th-place-fort-lauderdale-fl-33311.jpg"
- },
- {
-  "addr": "333 NW 17th Ct, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 169000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths, 975 Sq Ft",
-   "Canal Views, HOA ~$600/Mo (No Rental Restrictions - Verify"
-  ],
-  "source": "Shark",
-  "ask": 194000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/333-nw-17th-ct-fort-lauderdale-fl-33311.jpg"
  },
  {
   "addr": "West Park, FL 33023",
@@ -2165,6 +2134,17 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1913-myrtle-avenue-n-jacksonville-fl-32209.jpg"
  },
  {
+  "addr": "1387 Black Willow Trl, Altamonte Springs, FL 32714",
+  "city": "Jacksonville",
+  "county": "Duval",
+  "wholesale": 77000,
+  "arv": "215k",
+  "specs": [],
+  "source": "Investorlift",
+  "ask": 102000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1387-black-willow-trl-altamonte-springs-fl-32714.jpg"
+ },
+ {
   "addr": "JACKSONVILLE 32210",
   "city": "Jacksonville",
   "county": "Duval",
@@ -2250,6 +2230,17 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/port-charlotte-fl-33953.jpg"
  },
  {
+  "addr": "WINTER HAVEN, FL 33884",
+  "city": "Winter Haven",
+  "county": "Polk",
+  "wholesale": 333900,
+  "arv": "333.9k",
+  "specs": [],
+  "source": "Investorlift",
+  "ask": 358900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/winter-haven-fl-33884.jpg"
+ },
+ {
   "addr": "1025 S Central Ave, Lakeland, FL 33815",
   "city": "Lakeland",
   "county": "Polk",
@@ -2262,6 +2253,17 @@
   "source": "Shark",
   "ask": 224900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1025-s-central-ave-lakeland-fl-33815.jpg"
+ },
+ {
+  "addr": "Trenton, FL 32693",
+  "city": "Trenton",
+  "county": "Outros",
+  "wholesale": 139900,
+  "arv": "275k",
+  "specs": [],
+  "source": "Investorlift",
+  "ask": 164900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/trenton-fl-32693.jpg"
  },
  {
   "addr": "2-Car Garage, Split Fl",
@@ -2389,17 +2391,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1-residential-home-fl.jpg"
  },
  {
-  "addr": "1387 Black Willow Trl, Altamonte Springs, FL 32714",
-  "city": "Live Oak",
-  "county": "Outros",
-  "wholesale": 60000,
-  "arv": "215k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 85000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1387-black-willow-trl-altamonte-springs-fl-32714.jpg"
- },
- {
   "addr": "Spring Hill, FL 34608",
   "city": "Spring Hill",
   "county": "Outros",
@@ -2494,19 +2485,6 @@
   "source": "Investorlift",
   "ask": 160000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/st-petersburg-fl-33712.jpg"
- },
- {
-  "addr": ", FL",
-  "city": "",
-  "county": "Outros",
-  "wholesale": 249999,
-  "arv": "",
-  "specs": [
-   "Near 50%! Block W Bradenton Pool Home! $249,999"
-  ],
-  "source": "Beau Roberts",
-  "ask": 289999,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/fl.jpg"
  },
  {
   "addr": "Palm Coast, FL 32137",
@@ -2638,16 +2616,5 @@
   "source": "Investorlift",
   "ask": 150000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/north-fort-myers-fl-33917.jpg"
- },
- {
-  "addr": "10339 MERCER LN, PENSACOLA, FL 32514",
-  "city": "Pensacola",
-  "county": "Outros",
-  "wholesale": 150000,
-  "arv": "282k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 175000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/10339-mercer-ln-pensacola-fl-32514.jpg"
  }
 ]
