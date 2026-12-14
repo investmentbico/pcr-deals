@@ -1958,6 +1958,19 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/fort-pierce-fl-34981.jpg"
  },
  {
+  "addr": "Palm Bay, FL 32907",
+  "city": "Palm Bay",
+  "county": "Brevard",
+  "wholesale": 175000,
+  "arv": "3k",
+  "specs": [
+   "3 Bed / 2 Bath · 1,152 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 200000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/palm-bay-fl-32907.jpg"
+ },
+ {
   "addr": "1581 Emerson Dr SE, Palm Bay, FL 32909",
   "city": "Palm Bay",
   "county": "Brevard",
@@ -2266,6 +2279,19 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/daytona-beach-fl-32114.jpg"
  },
  {
+  "addr": "Jacksonville, FL 32209",
+  "city": "Jacksonville",
+  "county": "Duval",
+  "wholesale": 115500,
+  "arv": "25k",
+  "specs": [
+   "4 Bed / 2 Bath · 1,248 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 140500,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/jacksonville-fl-32209.jpg"
+ },
+ {
   "addr": "1556 W 32ND Street, Jacksonville, FL 32209",
   "city": "Jacksonville",
   "county": "Duval",
@@ -2356,19 +2382,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/989-westgate-dr-jacksonville-fl-32221.jpg"
  },
  {
-  "addr": "Jacksonville, FL 32209",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 115500,
-  "arv": "25k",
-  "specs": [
-   "4 Bed / 2 Bath · 1,248 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 140500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/jacksonville-fl-32209.jpg"
- },
- {
   "addr": "Hudson, FL 34667",
   "city": "Hudson",
   "county": "Pasco",
@@ -2380,6 +2393,19 @@
   "source": "Investorlift",
   "ask": 531900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/hudson-fl-34667.jpg"
+ },
+ {
+  "addr": "Tampa, FL 33613",
+  "city": "Tampa",
+  "county": "Hillsborough",
+  "wholesale": 341000,
+  "arv": "385k",
+  "specs": [
+   "3 Bed / 2 Bath · 1,717 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 366000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/tampa-fl-33613.jpg"
  },
  {
   "addr": "4424 W Iowa Ave, Tampa, FL 33616",
@@ -2394,19 +2420,6 @@
   "source": "Shark",
   "ask": 377000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/4424-w-iowa-ave-tampa-fl-33616.jpg"
- },
- {
-  "addr": "Tampa, FL 33613",
-  "city": "Tampa",
-  "county": "Hillsborough",
-  "wholesale": 341000,
-  "arv": "385k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,717 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 366000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/tampa-fl-33613.jpg"
  },
  {
   "addr": "Brandon, FL 33510",
@@ -2443,6 +2456,19 @@
   "source": "Shark",
   "ask": 224900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1025-s-central-ave-lakeland-fl-33815.jpg"
+ },
+ {
+  "addr": "1002 Del Harbour Drive, Delray Beach, FL 33483",
+  "city": "Haines City",
+  "county": "Outros",
+  "wholesale": 209900,
+  "arv": "3k",
+  "specs": [
+   "4 Bed / 2 Bath · 2,292 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 234900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1002-del-harbour-drive-delray-beach-fl-33483.jpg"
  },
  {
   "addr": "10 Yrs, Fl",
@@ -2641,19 +2667,6 @@
   "source": "Investorlift",
   "ask": 441700,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/gibsonton-fl-33534.jpg"
- },
- {
-  "addr": "1002 Del Harbour Drive, Delray Beach, FL 33483",
-  "city": "Haines City",
-  "county": "Outros",
-  "wholesale": 209900,
-  "arv": "3k",
-  "specs": [
-   "4 Bed / 2 Bath · 2,292 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 234900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1002-del-harbour-drive-delray-beach-fl-33483.jpg"
  },
  {
   "addr": "Marion Oaks, FL 34473",
