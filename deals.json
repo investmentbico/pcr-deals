@@ -1,100 +1,703 @@
 [
  {
+  "addr": "9490 SW 91st St, Miami, FL 33176",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 1189000,
+  "arv": "1,600,000+",
+  "specs": [
+   "4 Bed / 3 Bath \u00b7 2,406 Sq Ft",
+   "Lot 18,000 Sq Ft",
+   "Built 1969",
+   "Impact Windows"
+  ],
+  "source": "Jonathan",
+  "ask": 1219000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/9490-sw-91st-st-miami-fl-33176.jpg"
+ },
+ {
+  "addr": "1482 NE 174th St, North Miami Beach, FL 33162",
+  "city": "North Miami Beach",
+  "county": "Miami-Dade",
+  "wholesale": 439000,
+  "arv": "660,000+",
+  "specs": [
+   "4 Bed / 3 Bath \u00b7 1,363 Sq Ft",
+   "Lot 5,850 Sq Ft",
+   "Tenant Occupied"
+  ],
+  "source": "Jonathan",
+  "ask": 464000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1482-ne-174th-st-north-miami-beach-fl-33162.jpg"
+ },
+ {
+  "addr": "XXXX SW 85th Ave, Miami, FL 33156",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 565000,
+  "arv": "850,000",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 1,379 Sq Ft",
+   "Lot 7,875 Sq Ft",
+   "Built 1954"
+  ],
+  "source": "Jonathan",
+  "ask": 590000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/xxxx-sw-85th-ave-miami-fl-33156.jpg"
+ },
+ {
+  "addr": "1106 NW 65th St, Miami, FL 33150",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 379900,
+  "arv": "",
+  "specs": [
+   "3 Bed / 1 Bath \u00b7 1,075 Sq Ft",
+   "Lot 4,500 Sq Ft",
+   "Tenant Occupied",
+   "No Hoa"
+  ],
+  "source": "Jonathan",
+  "ask": 404900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1106-nw-65th-st-miami-fl-33150.jpg"
+ },
+ {
+  "addr": "2930 NW 14th Ct, Miami, FL 33142",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 361000,
+  "arv": "",
+  "specs": [
+   "2 Bed / 2 Bath \u00b7 1,063 Sq Ft",
+   "Lot 6,098 Sq Ft",
+   "Built 1945",
+   "Tenant Occupied"
+  ],
+  "source": "Jonathan",
+  "ask": 386000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2930-nw-14th-ct-miami-fl-33142.jpg"
+ },
+ {
+  "addr": "19762 Bel Aire Dr, Cutler Bay, FL 33157",
+  "city": "Cutler Bay",
+  "county": "Miami-Dade",
+  "wholesale": 635000,
+  "arv": "800,000",
+  "specs": [
+   "5 Bed / 3 Bath \u00b7 2,034 Sq Ft",
+   "Lot 9,375 Sq Ft",
+   "No Hoa",
+   "Waterfront"
+  ],
+  "source": "Jonathan",
+  "ask": 660000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/19762-bel-aire-dr-cutler-bay-fl-33157.jpg"
+ },
+ {
+  "addr": "850 SW 5th St, Miami, FL 33130",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 900000,
+  "arv": "",
+  "specs": [
+   "5 Bed / 4 Bath \u00b7 2,532 Sq Ft",
+   "Lot 7,500 Sq Ft",
+   "Updated Kitchen"
+  ],
+  "source": "Jonathan",
+  "ask": 930000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/850-sw-5th-st-miami-fl-33130.jpg"
+ },
+ {
+  "addr": "261 E 50th St, Hialeah, FL 33013",
+  "city": "Hialeah",
+  "county": "Miami-Dade",
+  "wholesale": 465000,
+  "arv": "640,000+",
+  "specs": [
+   "2 Bed / 1 Bath \u00b7 1,676 Sq Ft",
+   "Lot 6,700 Sq Ft",
+   "Built 1950",
+   "No Hoa"
+  ],
+  "source": "Jonathan",
+  "ask": 490000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/261-e-50th-st-hialeah-fl-33013.jpg"
+ },
+ {
+  "addr": "4381 SW 16th St, Miami, FL 33134",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 869900,
+  "arv": "1,250,000",
+  "specs": [
+   "5 Bed / 2 Bath \u00b7 1,637 Sq Ft"
+  ],
+  "source": "Jonathan",
+  "ask": 899900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4381-sw-16th-st-miami-fl-33134.jpg"
+ },
+ {
+  "addr": "1301 NE 180th St, North Miami Beach, FL 33162",
+  "city": "North Miami Beach",
+  "county": "Miami-Dade",
+  "wholesale": 439000,
+  "arv": "",
+  "specs": [
+   "4 Bed / 3 Bath \u00b7 2,042 Sq Ft",
+   "Built 1955",
+   "Pool",
+   "Corner Lot"
+  ],
+  "source": "Jonathan",
+  "ask": 464000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1301-ne-180th-st-north-miami-beach-fl-33162.jpg"
+ },
+ {
+  "addr": "221 NW 16th Ave, Miami, FL 33125",
+  "city": "Miami",
+  "county": "Miami-Dade",
+  "wholesale": 797000,
+  "arv": "",
+  "specs": [
+   "4 Units \u00b7 1,890 Sq Ft",
+   "Lot 5,000 Sq Ft",
+   "Built 1952",
+   "Tenant Occupied"
+  ],
+  "source": "Jonathan",
+  "ask": 827000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/221-nw-16th-ave-miami-fl-33125.jpg"
+ },
+ {
   "addr": "Hialeah, FL 33013",
   "city": "Hialeah",
   "county": "Miami-Dade",
   "wholesale": 599900,
   "arv": "75k",
   "specs": [
-   "3 Bed / 1 Bath · 2,034 Sq Ft"
+   "3 Bed / 1 Bath \u00b7 2,034 Sq Ft"
   ],
   "source": "Investorlift",
   "ask": 624900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/hialeah-fl-33013.jpg"
  },
  {
-  "addr": "1120 NW 31st St, Miami, FL 33127",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 407070,
+  "addr": "1628 Lauderdale Manor Dr, Fort Lauderdale, FL 33311",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 214900,
   "arv": "",
   "specs": [
-   "2 Beds / 1 Bath (Potential Additional Bed/Bath), 1,285 Sq Ft (5,500 Sq",
-   "CBS Single Family Home (Santa Clara / Allapattah - Near"
+   "2 Bed / 1 Bath \u00b7 572 Sq Ft",
+   "Lot 4,831 Sq Ft"
   ],
-  "source": "Shark",
-  "ask": 432070,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1120-nw-31st-st-miami-fl-33127.jpg"
+  "source": "Jonathan",
+  "ask": 239900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1628-lauderdale-manor-dr-fort-lauderdale-fl-33311.jpg"
  },
  {
-  "addr": "5930 SW 44th Ter, Miami, FL 33155",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 839900,
+  "addr": "1424 NW 2nd Ave, Fort Lauderdale, FL 33311",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 339990,
   "arv": "",
   "specs": [
-   "6 Beds / 2 Baths, 2,138 Sq Ft",
-   "Single Family Home, Luxury Renovation Opportunity"
+   "3 Bed / 2 Bath \u00b7 1,358 Sq Ft",
+   "Tenant Occupied"
   ],
-  "source": "Shark",
-  "ask": 869900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5930-sw-44th-ter-miami-fl-33155.jpg"
+  "source": "Jonathan",
+  "ask": 364990,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1424-nw-2nd-ave-fort-lauderdale-fl-33311.jpg"
  },
  {
-  "addr": "9834 SW 222nd St, Cutler Bay, FL 33190",
-  "city": "Cutler Bay",
-  "county": "Miami-Dade",
-  "wholesale": 399900,
+  "addr": "4830 SW 44th Ave, Fort Lauderdale, FL 33314",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 390000,
   "arv": "",
   "specs": [
-   "3 Beds / 2 Baths, 1,423 Sq Ft",
-   "Clean Property, Rehab Needed"
+   "3 Bed / 2 Bath \u00b7 1,215 Sq Ft",
+   "Lot 6,000 Sq Ft",
+   "Built 1957",
+   "No Hoa"
   ],
-  "source": "Shark",
-  "ask": 424900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/9834-sw-222nd-st-cutler-bay-fl-33190.jpg"
+  "source": "Jonathan",
+  "ask": 415000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4830-sw-44th-ave-fort-lauderdale-fl-33314.jpg"
  },
  {
-  "addr": "15005 SW 305th Ter, Homestead, FL 33033",
-  "city": "Homestead",
-  "county": "Miami-Dade",
-  "wholesale": 397500,
+  "addr": "11 NW 4th St, Pompano Beach, FL 33069",
+  "city": "Pompano Beach",
+  "county": "Broward",
+  "wholesale": 307000,
+  "arv": "",
+  "specs": [
+   "5 Bed / 2 Bath \u00b7 1,346 Sq Ft",
+   "Lot 5,151 Sq Ft"
+  ],
+  "source": "Jonathan",
+  "ask": 332000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/11-nw-4th-st-pompano-beach-fl-33069.jpg"
+ },
+ {
+  "addr": "240 SW 18th St, Pompano Beach, FL 33060",
+  "city": "Pompano Beach",
+  "county": "Broward",
+  "wholesale": 579900,
+  "arv": "750,000\u2013$800,000",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 2,084 Sq Ft",
+   "Lot 10,194 Sq Ft",
+   "Pool",
+   "No Hoa"
+  ],
+  "source": "Jonathan",
+  "ask": 604900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/240-sw-18th-st-pompano-beach-fl-33060.jpg"
+ },
+ {
+  "addr": "5531 SW 44th Ave, Dania Beach, FL 33314",
+  "city": "Dania Beach",
+  "county": "Broward",
+  "wholesale": 389900,
+  "arv": "",
+  "specs": [
+   "1,684 Sq Ft",
+   "No Hoa",
+   "Impact Windows"
+  ],
+  "source": "Jonathan",
+  "ask": 414900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5531-sw-44th-ave-dania-beach-fl-33314.jpg"
+ },
+ {
+  "addr": "616 NW 3rd Ave, Pompano Beach, FL 33060",
+  "city": "Pompano Beach",
+  "county": "Broward",
+  "wholesale": 597900,
+  "arv": "",
+  "specs": [
+   "5 Bed / 3 Bath \u00b7 2,119 Sq Ft",
+   "Built 1971",
+   "Tenant Occupied",
+   "New Roof"
+  ],
+  "source": "Jonathan",
+  "ask": 622900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/616-nw-3rd-ave-pompano-beach-fl-33060.jpg"
+ },
+ {
+  "addr": "3031 NW 21st St, Fort Lauderdale, FL 33311",
+  "city": "Fort Lauderdale",
+  "county": "Broward",
+  "wholesale": 319990,
+  "arv": "",
+  "specs": [
+   "4 Bed / 2 Bath \u00b7 1,910 Sq Ft",
+   "Full Rehab"
+  ],
+  "source": "Jonathan",
+  "ask": 344990,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/3031-nw-21st-st-fort-lauderdale-fl-33311.jpg"
+ },
+ {
+  "addr": "5351 NW 41st Way, Coconut Creek, FL 33073",
+  "city": "Coconut Creek",
+  "county": "Broward",
+  "wholesale": 529900,
+  "arv": "",
+  "specs": [
+   "4 Bed / 3 Bath \u00b7 2,308 Sq Ft",
+   "Lot 4,526 Sq Ft",
+   "Built 1994"
+  ],
+  "source": "Jonathan",
+  "ask": 554900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5351-nw-41st-way-coconut-creek-fl-33073.jpg"
+ },
+ {
+  "addr": "00 NW 92nd Ave, Tamarac, FL 33321",
+  "city": "Tamarac",
+  "county": "Broward",
+  "wholesale": 289900,
+  "arv": "",
+  "specs": [
+   "2 Bed / 2 Bath \u00b7 1,517 Sq Ft",
+   "Lot 8,366 Sq Ft",
+   "Built 1974"
+  ],
+  "source": "Jonathan",
+  "ask": 314900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/00-nw-92nd-ave-tamarac-fl-33321.jpg"
+ },
+ {
+  "addr": "892 NW 66th Ave, Plantation, FL 33317",
+  "city": "Plantation",
+  "county": "Broward",
+  "wholesale": 569900,
+  "arv": "835,000",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 1,704 Sq Ft"
+  ],
+  "source": "Jonathan",
+  "ask": 594900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/892-nw-66th-ave-plantation-fl-33317.jpg"
+ },
+ {
+  "addr": "2809 NE 9th Ave, Wilton Manors, FL 33334",
+  "city": "Wilton Manors",
+  "county": "Broward",
+  "wholesale": 519900,
+  "arv": "825,000",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 1,280 Sq Ft"
+  ],
+  "source": "Jonathan",
+  "ask": 544900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2809-ne-9th-ave-wilton-manors-fl-33334.jpg"
+ },
+ {
+  "addr": "15427 San Diego Dr, Loxahatchee Groves, FL 33470",
+  "city": "Loxahatchee Groves",
+  "county": "Palm Beach",
+  "wholesale": 329900,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2 Baths, 1,271 Sq Ft (16,909 Sq Ft / Approx. 0.39-Acre Lot)",
+   "Ranch-Style Concrete Block Single Family Home, Renovated Kitchen & Baths,"
+  ],
+  "source": "Shark",
+  "ask": 354900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/15427-san-diego-dr-loxahatchee-groves-fl-33470.jpg"
+ },
+ {
+  "addr": "1049 Highview Rd, Lake Worth Beach, FL 33462",
+  "city": "Lake Worth Beach",
+  "county": "Palm Beach",
+  "wholesale": 229900,
+  "arv": "",
+  "specs": [
+   "2 Bed / 1 Bath \u00b7 780 Sq Ft",
+   "Built 1960"
+  ],
+  "source": "Jonathan",
+  "ask": 254900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1049-highview-rd-lake-worth-beach-fl-33462.jpg"
+ },
+ {
+  "addr": "1216 Highland Rd, Lake Worth, FL 33462",
+  "city": "Lake Worth",
+  "county": "Palm Beach",
+  "wholesale": 379900,
+  "arv": "550,000",
+  "specs": [
+   "4 Bed / 2 Bath \u00b7 1,767 Sq Ft",
+   "Lot 7,841 Sq Ft",
+   "Built 1952",
+   "New Roof"
+  ],
+  "source": "Jonathan",
+  "ask": 404900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1216-highland-rd-lake-worth-fl-33462.jpg"
+ },
+ {
+  "addr": "Boynton Beach, FL 33472",
+  "city": "Boynton Beach",
+  "county": "Palm Beach",
+  "wholesale": 130000,
+  "arv": "315k",
+  "specs": [],
+  "source": "Investorlift",
+  "ask": 155000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/boynton-beach-fl-33472.jpg"
+ },
+ {
+  "addr": "Port St. Lucie, FL 34953",
+  "city": "Port St. Lucie",
+  "county": "St. Lucie",
+  "wholesale": 239000,
+  "arv": "31k",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 1,365 Sq Ft"
+  ],
+  "source": "Investorlift",
+  "ask": 264000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/port-st-lucie-fl-34953.jpg"
+ },
+ {
+  "addr": "1606 Terrace St, Cocoa, FL 32922",
+  "city": "Cocoa",
+  "county": "Brevard",
+  "wholesale": 139900,
+  "arv": "250,000",
+  "specs": [
+   "3 Beds / 1 Bath, 1,396 Sq Ft",
+   "Single Family Home, Newer Roof, Newer HVAC, 33-Foot-Deep Garage"
+  ],
+  "source": "Shark",
+  "ask": 164900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1606-terrace-st-cocoa-fl-32922.jpg"
+ },
+ {
+  "addr": "5034 Old Cheney Hwy, Orlando, FL 32807",
+  "city": "Orlando",
+  "county": "Orange",
+  "wholesale": 316900,
+  "arv": "",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 1,301 Sq Ft",
+   "Lot 13,113 Sq Ft",
+   "Built 1952",
+   "Pool"
+  ],
+  "source": "Jonathan",
+  "ask": 341900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5034-old-cheney-hwy-orlando-fl-32807.jpg"
+ },
+ {
+  "addr": "5257 Wildflower Rd, Orlando, FL 32821",
+  "city": "Orlando",
+  "county": "Orange",
+  "wholesale": 325900,
+  "arv": "",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 1,973 Sq Ft",
+   "Lot 9,852 Sq Ft",
+   "No Hoa"
+  ],
+  "source": "Jonathan",
+  "ask": 350900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5257-wildflower-rd-orlando-fl-32821.jpg"
+ },
+ {
+  "addr": "1310 N Bumby Ave, Orlando, FL 32803",
+  "city": "Orlando",
+  "county": "Orange",
+  "wholesale": 434999,
+  "arv": "625,000+",
+  "specs": [
+   "4 Bed / 2 Bath \u00b7 1,456 Sq Ft",
+   "Lot 9,751 Sq Ft",
+   "Built 1951"
+  ],
+  "source": "Jonathan",
+  "ask": 459999,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1310-n-bumby-ave-orlando-fl-32803.jpg"
+ },
+ {
+  "addr": "716 Leonardo Ct, Kissimmee, FL 34758",
+  "city": "Kissimmee",
+  "county": "Osceola",
+  "wholesale": 190000,
+  "arv": "",
+  "specs": [
+   "3 Beds / 2 Baths, 1,851 Sq Ft",
+   "Stucco Single Family Home"
+  ],
+  "source": "Shark",
+  "ask": 215000,
+  "img": ""
+ },
+ {
+  "addr": "1241 Dena St, Jacksonville, FL 32254",
+  "city": "Jacksonville",
+  "county": "Duval",
+  "wholesale": 55000,
+  "arv": "160,000",
+  "specs": [
+   "3 Beds / 1 Bath, 936 Sq Ft",
+   "One-Story Single Family Home (Westside Woodstock), Detached 24 x 30",
+   "3 Beds / 2 Baths, 2,616 Sq Ft",
+   "Built 2006 Block Single Family Home, Slab Foundation, Attached Garage,"
+  ],
+  "source": "Shark",
+  "ask": 80000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1241-dena-st-jacksonville-fl-32254.jpg"
+ },
+ {
+  "addr": "5874 Stuart Ave, Jacksonville, FL 32254",
+  "city": "Jacksonville",
+  "county": "Duval",
+  "wholesale": 115000,
+  "arv": "",
+  "specs": [
+   "4 Beds / 2 Baths, 1,976 Sq Ft",
+   "Concrete / Wood Siding Single Family Home, Shingle Roof, Public Sewer"
+  ],
+  "source": "Shark",
+  "ask": 140000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5874-stuart-ave-jacksonville-fl-32254.jpg"
+ },
+ {
+  "addr": "2103 W 13TH Street, Jacksonville, FL 32209",
+  "city": "Jacksonville",
+  "county": "Duval",
+  "wholesale": 85000,
+  "arv": "190,000",
+  "specs": [
+   "3 Beds / 2 Baths, 1,278 Sq Ft",
+   "Brick Single Family Home, Corner Lot, Rehab Needed, Currently Rented at"
+  ],
+  "source": "Shark",
+  "ask": 110000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2103-w-13th-street-jacksonville-fl-32209.jpg"
+ },
+ {
+  "addr": "3356 Ardisia Rd N, Jacksonville, FL 32209",
+  "city": "Jacksonville",
+  "county": "Duval",
+  "wholesale": 103500,
   "arv": "",
   "specs": [
    "4 Beds / 2 Baths",
-   "CBS Single Family Home, Cosmetic Renovation Needed"
+   "Single Family Home, Partially Updated (New Plumbing Fixtures, Lighting"
   ],
   "source": "Shark",
-  "ask": 422500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/15005-sw-305th-ter-homestead-fl-33033.jpg"
+  "ask": 128500,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/3356-ardisia-rd-n-jacksonville-fl-32209.jpg"
  },
  {
-  "addr": "508 W 1st Ave, Hialeah, FL 33010",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 4099900,
-  "arv": "",
+  "addr": "6708 Forbes Rd, Zephyrhills, FL 33540",
+  "city": "Zephyrhills",
+  "county": "Pasco",
+  "wholesale": 194900,
+  "arv": "325,000",
   "specs": [
-   "8,251 Sq Ft",
-   "Multi-Family Property"
+   "3 Beds / 2 Baths, 1,449 Sq Ft (0.55-Acre Lot)",
+   "Single Family Home, Renovation & Value-Add Potential"
   ],
   "source": "Shark",
-  "ask": 4209900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/508-w-1st-ave-hialeah-fl-33010.jpg"
+  "ask": 219900,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6708-forbes-rd-zephyrhills-fl-33540.jpg"
  },
  {
-  "addr": "345 NE 129th St, North Miami, FL 33161",
-  "city": "North Miami",
-  "county": "Miami-Dade",
-  "wholesale": 524900,
+  "addr": "8211 Matthew Dr, New Port Richey, FL 34653",
+  "city": "New Port Richey",
+  "county": "Pasco",
+  "wholesale": 265000,
   "arv": "",
   "specs": [
-   "3 Beds / 2 Baths (Can Be Converted to 4/3), 2,376 Sq Ft",
-   "Single Family Home, Outdated / Value-Add Potential, Potential Market Rent"
+   "3 Beds / 2 Baths, 1,562 Sq Ft",
+   "Single Family Home, 2-Car Garage, Renovated / Move-In Ready (Updated"
   ],
   "source": "Shark",
-  "ask": 549900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/345-ne-129th-st-north-miami-fl-33161.jpg"
+  "ask": 290000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8211-matthew-dr-new-port-richey-fl-34653.jpg"
+ },
+ {
+  "addr": "4424 W Iowa Ave, Tampa, FL 33616",
+  "city": "Tampa",
+  "county": "Hillsborough",
+  "wholesale": 352000,
+  "arv": "545,000",
+  "specs": [
+   "3 Beds / 2 Baths, 1,528 Sq Ft",
+   "Single Family Home (South Tampa), Updated Interior, Newer Roof"
+  ],
+  "source": "Shark",
+  "ask": 377000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4424-w-iowa-ave-tampa-fl-33616.jpg"
+ },
+ {
+  "addr": "12 Bay Spring Pl, Palm Coast, FL 32137",
+  "city": "Palm Coast",
+  "county": "Outros",
+  "wholesale": 267000,
+  "arv": "",
+  "specs": [
+   "4 Beds / 2 Baths, 2,356 Sq Ft (10,019 Sq Ft Lot)",
+   "Stucco Single Family Home, Slab Foundation, Septic Tank"
+  ],
+  "source": "Shark",
+  "ask": 292000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/12-bay-spring-pl-palm-coast-fl-32137.jpg"
+ },
+ {
+  "addr": "86452 Sand Hickory Trl, Yulee, FL 32097",
+  "city": "Yulee",
+  "county": "Outros",
+  "wholesale": 140000,
+  "arv": "340,000",
+  "specs": [
+   "3 Beds / 2 Baths, 1,549 Sq Ft",
+   "One-Story Single Family Home (Hickory Village), 2-Car Garage, City Water"
+  ],
+  "source": "Shark",
+  "ask": 165000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/86452-sand-hickory-trl-yulee-fl-32097.jpg"
+ },
+ {
+  "addr": "1510 10th St W, Bradenton, FL 34205",
+  "city": "Bradenton",
+  "county": "Outros",
+  "wholesale": 249990,
+  "arv": "",
+  "specs": [
+   "3 Beds / 3 Baths Total (3 Units \u2014 1/1 Each), 1,480 Sq Ft Combined Living",
+   "Triplex / Multifamily Property"
+  ],
+  "source": "Shark",
+  "ask": 274990,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1510-10th-st-w-bradenton-fl-34205.jpg"
+ },
+ {
+  "addr": "7952 Bogart Dr, North Fort Myers, FL 33917",
+  "city": "North Fort Myers",
+  "county": "Outros",
+  "wholesale": 89990,
+  "arv": "215,000",
+  "specs": [
+   "3 Beds / 2 Baths, 1,350 Sq Ft (Per Tax Records; 11,587 Sq Ft Lot)",
+   "Single Family Home, Built 2007, Detached Garage, Original Roof & A/C,"
+  ],
+  "source": "Shark",
+  "ask": 114990,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/7952-bogart-dr-north-fort-myers-fl-33917.jpg"
+ },
+ {
+  "addr": "9355 Horizon Dr, Spring Hill, FL 34608",
+  "city": "Spring Hill",
+  "county": "Outros",
+  "wholesale": 169900,
+  "arv": "300,000\u2013$320,000",
+  "specs": [
+   "2 Beds / 2 Baths, 1,542 Sq Ft (0.30-Acre / 13,068 Sq Ft Corner Lot)",
+   "CBS Single Family Home, 2-Car Garage, Newer Garage Door, Architectural"
+  ],
+  "source": "Shark",
+  "ask": 194900,
+  "img": ""
+ },
+ {
+  "addr": "4364 Vestawood Ct, Sanford, FL 32773",
+  "city": "Sanford",
+  "county": "Outros",
+  "wholesale": 264990,
+  "arv": "390,000",
+  "specs": [
+   "3 Beds / 2 Baths, 1,826 Sq Ft (12,632 Sq Ft Lot)",
+   "Single Family Home, 2-Car Garage, Roof Approx. 17 Yrs, A/C Approx. 2 Yrs,"
+  ],
+  "source": "Shark",
+  "ask": 289990,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4364-vestawood-ct-sanford-fl-32773.jpg"
+ },
+ {
+  "addr": "30 Days or Less S College Ave, Inverness, FL 34452",
+  "city": "Inverness",
+  "county": "Outros",
+  "wholesale": 160000,
+  "arv": "232,000",
+  "specs": [
+   "3 Bed / 2 Bath \u00b7 968 Sq Ft",
+   "Lot 9,601 Sq Ft",
+   "Built 1985",
+   "New Roof"
+  ],
+  "source": "Jonathan",
+  "ask": 185000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/30-days-or-less-s-college-ave-inverness-fl-34452.jpg"
  },
  {
   "addr": "290 NE 115th St, Miami, FL 33161",
@@ -117,7 +720,7 @@
   "wholesale": 359990,
   "arv": "537,040",
   "specs": [
-   "4 Beds / 2 Baths, 1,568 Sq Ft (1,568 vs. 1,586 Sq Ft Reported — To Be",
+   "4 Beds / 2 Baths, 1,568 Sq Ft (1,568 vs. 1,586 Sq Ft Reported \u2014 To Be",
    "Single Family Home, Split Floor Plan, Structurally Sound (Per Seller),"
   ],
   "source": "Shark",
@@ -129,7 +732,7 @@
   "city": "Miami Beach",
   "county": "Miami-Dade",
   "wholesale": 192500,
-  "arv": "330,000–$360,000",
+  "arv": "330,000\u2013$360,000",
   "specs": [
    "1 Bed / 1 Bath, 350 Sq Ft",
    "Condo, Directly on Ocean Drive, HOA $600/Mo, Short-Term Rentals Allowed,"
@@ -137,34 +740,6 @@
   "source": "Shark",
   "ask": 217500,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/306-miami-beach-fl-33139.jpg"
- },
- {
-  "addr": "1279 NE 110th St, Miami, FL 33161",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 590000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 4 Baths Total, 1,600 Sq Ft",
-   "4-Unit Multifamily Property, All 4 Units Tenant Occupied (Unit 1: 1/1"
-  ],
-  "source": "Shark",
-  "ask": 615000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1279-ne-110th-st-miami-fl-33161.jpg"
- },
- {
-  "addr": "638 NW 65th St, Miami, FL 33150",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 630000,
-  "arv": "",
-  "specs": [
-   "5 Beds Total, 2,508 Sq Ft",
-   "3-Unit Multifamily Property, All 3 Units Tenant Occupied (Unit 1: 2 Beds"
-  ],
-  "source": "Shark",
-  "ask": 655000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/638-nw-65th-st-miami-fl-33150.jpg"
  },
  {
   "addr": "1339 71st St, Miami Beach, FL 33141",
@@ -209,48 +784,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/3305-e-8th-ave-hialeah-fl-33013.jpg"
  },
  {
-  "addr": "1301 NE 180th St, North Miami Beach, FL 33162",
-  "city": "North Miami Beach",
-  "county": "Miami-Dade",
-  "wholesale": 455000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths",
-   "Single Family Home, Corner Lot, Renovations Needed, Value-Add Opportunity"
-  ],
-  "source": "Shark",
-  "ask": 480000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1301-ne-180th-st-north-miami-beach-fl-33162.jpg"
- },
- {
-  "addr": "11339 Peachtree Dr, Miami, FL 33161",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 559900,
-  "arv": "700,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,544 Sq Ft (10,900 Sq Ft Lot)",
-   "CBS Single Family Home, Roof Replaced 2019, No A/C, No Reported"
-  ],
-  "source": "Shark",
-  "ask": 584900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/11339-peachtree-dr-miami-fl-33161.jpg"
- },
- {
-  "addr": "751 E 35th St, Hialeah, FL 33013",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 589900,
-  "arv": "750,000–$800,000",
-  "specs": [
-   "3 Beds / 1 Bath, 2,034 Sq Ft (10,960 Sq Ft Lot)",
-   "CBS Single Family Home, Original Roof, Original A/C, No Reported"
-  ],
-  "source": "Shark",
-  "ask": 614900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/751-e-35th-st-hialeah-fl-33013.jpg"
- },
- {
   "addr": "85th Ave, Miami, FL 33156",
   "city": "Miami",
   "county": "Miami-Dade",
@@ -265,20 +798,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/85th-ave-miami-fl-33156.jpg"
  },
  {
-  "addr": "743 NW 63rd St, Miami, FL 33150",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 370000,
-  "arv": "550,000",
-  "specs": [
-   "4 Beds / 2 Baths, 1,677 Sq Ft",
-   "Single Family Home, Cosmetic Renovations Needed, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 395000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/743-nw-63rd-st-miami-fl-33150.jpg"
- },
- {
   "addr": "325 NW 135th St, North Miami, FL 33168",
   "city": "North Miami",
   "county": "Miami-Dade",
@@ -291,34 +810,6 @@
   "source": "Shark",
   "ask": 424990,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/325-nw-135th-st-north-miami-fl-33168.jpg"
- },
- {
-  "addr": "221 NW 16th Ave, Miami, FL 33125",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 797000,
-  "arv": "",
-  "specs": [
-   "1,890 Sq Ft Building",
-   "CBS / Block Fourplex (4 Units), Tenant Occupied"
-  ],
-  "source": "Shark",
-  "ask": 827000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/221-nw-16th-ave-miami-fl-33125.jpg"
- },
- {
-  "addr": "1466 NE 177th St, North Miami Beach, FL 33162",
-  "city": "North Miami Beach",
-  "county": "Miami-Dade",
-  "wholesale": 419000,
-  "arv": "600,000–$620,000",
-  "specs": [
-   "4 Beds / 2 Baths, 1,328 Sq Ft (Tax Records) / Approx. 1,500 Sq Ft Incl.",
-   "CBS Single Family Home, Garage Conversion (Permit Status to Be Verified),"
-  ],
-  "source": "Shark",
-  "ask": 444000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1466-ne-177th-st-north-miami-beach-fl-33162.jpg"
  },
  {
   "addr": "X NW 84th Ct, Doral, FL 33122",
@@ -347,34 +838,6 @@
   "source": "Shark",
   "ask": 424900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/18631-sw-122nd-ct-miami-fl-33177.jpg"
- },
- {
-  "addr": "2760 NW 212th Ter, Miami Gardens, FL 33056",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 419000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 1,104 Sq Ft",
-   "Single Family Home, Corner Lot, Driveway Parking, Spacious Yard / Room"
-  ],
-  "source": "Shark",
-  "ask": 444000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2760-nw-212th-ter-miami-gardens-fl-33056.jpg"
- },
- {
-  "addr": "19764 NW 54th Ave, Miami Gardens, FL 33055",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 452600,
-  "arv": "550,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,658 Sq Ft",
-   "One-Story CBS Single Family Home (Lakes of Acadia), Tile Flooring"
-  ],
-  "source": "Shark",
-  "ask": 477600,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/19764-nw-54th-ave-miami-gardens-fl-33055.jpg"
  },
  {
   "addr": "6560 W 12th Ave, Hialeah, FL 33012",
@@ -447,62 +910,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/3125-nw-163rd-st-miami-gardens-fl-33054.jpg"
  },
  {
-  "addr": "337 NE 36th Terrace, Homestead, FL 33033",
-  "city": "Homestead",
-  "county": "Miami-Dade",
-  "wholesale": 425000,
-  "arv": "580,000",
-  "specs": [
-   "4 Beds / 3 Baths, 2,389 Sq Ft",
-   "CBS Single Family Home (Bali at Oasis), Built 2006, 2-Car Garage, HOA"
-  ],
-  "source": "Shark",
-  "ask": 450000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/337-ne-36th-terrace-homestead-fl-33033.jpg"
- },
- {
-  "addr": "359 E 12th St, Hialeah, FL 33010",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 460000,
-  "arv": "",
-  "specs": [
-   "Main House + Rear Detached House (5-Unit Rental Potential; Main House",
-   "CBS Construction, Plumbing & Conversion Work Done / Bathrooms in Place"
-  ],
-  "source": "Shark",
-  "ask": 485000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/359-e-12th-st-hialeah-fl-33010.jpg"
- },
- {
-  "addr": "1585 NW 82nd St, Miami, FL 33147",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 342500,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath (Space to Convert to 3/2), 1,151 Sq Ft",
-   "CBS Single Family Home (West Little River), Enclosed Rear Porch w/"
-  ],
-  "source": "Shark",
-  "ask": 367500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1585-nw-82nd-st-miami-fl-33147.jpg"
- },
- {
-  "addr": "4371 SW 13th Ter, Miami, FL 33134",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 1100000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,504 Sq Ft",
-   "CBS & Hollow Tile Single Family Pool Home (Granada), One-Story, Pool,"
-  ],
-  "source": "Shark",
-  "ask": 1130000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4371-sw-13th-ter-miami-fl-33134.jpg"
- },
- {
   "addr": "18020 NW 7th Ave, Miami Gardens, FL 33169",
   "city": "Miami Gardens",
   "county": "Miami-Dade",
@@ -531,34 +938,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/3330-nw-98th-st-miami-fl-33147.jpg"
  },
  {
-  "addr": "2508, Hialeah, FL 33015",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 315000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths, 1,598 Sq Ft",
-   "Condo / Townhouse, HOA $534/Mo, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 340000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2508-hialeah-fl-33015.jpg"
- },
- {
-  "addr": "1346 SW 22nd Ave, Miami, FL 33145",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 545000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,454 Sq Ft",
-   "Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 570000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1346-sw-22nd-ave-miami-fl-33145.jpg"
- },
- {
   "addr": "17961 NW 5th Ave, Miami Gardens, FL 33169",
   "city": "Miami Gardens",
   "county": "Miami-Dade",
@@ -573,62 +952,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/17961-nw-5th-ave-miami-gardens-fl-33169.jpg"
  },
  {
-  "addr": "12450 NW 13th Ave, North Miami, FL 33167",
-  "city": "North Miami",
-  "county": "Miami-Dade",
-  "wholesale": 334900,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath, 720 Sq Ft",
-   "Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 359900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/12450-nw-13th-ave-north-miami-fl-33167.jpg"
- },
- {
-  "addr": "4381 SW 16th St, Miami, FL 33134",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 929900,
-  "arv": "",
-  "specs": [
-   "5 Beds / 2 Baths, 1,637 Sq Ft",
-   "Single Family Home, Potential Market Rent $7,500/Mo"
-  ],
-  "source": "Shark",
-  "ask": 959900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4381-sw-16th-st-miami-fl-33134.jpg"
- },
- {
-  "addr": "7646 NW 14th Pl, Miami, FL 33147",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 399900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,424 Sq Ft",
-   "Single Family Home, Potential Market Rent $3,150/Mo"
-  ],
-  "source": "Shark",
-  "ask": 424900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/7646-nw-14th-pl-miami-fl-33147.jpg"
- },
- {
-  "addr": "21332 SW 87th Pl, Cutler Bay, FL 33189",
-  "city": "Cutler Bay",
-  "county": "Miami-Dade",
-  "wholesale": 394900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2.5 Baths, 1,824 Sq Ft",
-   "Two-Story Lakefront Single Family Home (Gated Community w/ Pool &"
-  ],
-  "source": "Shark",
-  "ask": 419900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/21332-sw-87th-pl-cutler-bay-fl-33189.jpg"
- },
- {
   "addr": "84th Ct, Doral, FL 33122",
   "city": "Doral",
   "county": "Miami-Dade",
@@ -641,20 +964,6 @@
   "source": "Shark",
   "ask": 1510000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/84th-ct-doral-fl-33122.jpg"
- },
- {
-  "addr": "3072 NW 57th St Miami, FL 33142",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 360000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,180 Sq Ft",
-   "Single Family Home, Roof 2018, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 385000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/3072-nw-57th-st-miami-fl-33142.jpg"
  },
  {
   "addr": "11761 SW 173rd St, Miami, FL 33177",
@@ -685,34 +994,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1755-nw-77th-st-miami-fl-33147.jpg"
  },
  {
-  "addr": "945 E 29th St, Hialeah, FL 33013",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 430000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath (Currently 3/1; Recorded as 957 Sq Ft), 8,276 Sq Ft",
-   "Single Family Home / TOD Development Site (Possible Up to 10 Units —"
-  ],
-  "source": "Shark",
-  "ask": 455000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/945-e-29th-st-hialeah-fl-33013.jpg"
- },
- {
-  "addr": "184th Terrace, Cutler Bay, FL 33157",
-  "city": "Cutler Bay",
-  "county": "Miami-Dade",
-  "wholesale": 525000,
-  "arv": "750,000",
-  "specs": [
-   "4 Beds / 2 Baths, 1,953 Sq Ft",
-   "CBS Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 550000,
-  "img": ""
- },
- {
   "addr": "5 Madrid St, Coral Gables, FL 33134",
   "city": "Coral Gables",
   "county": "Miami-Dade",
@@ -728,476 +1009,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/5-madrid-st-coral-gables-fl-33134.jpg"
  },
  {
-  "addr": "555 NW 9th St, Florida City, FL 33034",
-  "city": "Florida City",
-  "county": "Miami-Dade",
-  "wholesale": 188000,
-  "arv": "299,000",
-  "specs": [
-   "2 Beds / 1 Bath, 1,084 Sq Ft",
-   "CBS Single Family Home, Carport, Cosmetic Renovations Needed"
-  ],
-  "source": "Shark",
-  "ask": 213000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/555-nw-9th-st-florida-city-fl-33034.jpg"
- },
- {
-  "addr": "2110 NW 131st St, Miami, FL 33167",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 419999,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,700 Sq Ft (10,500 Sq Ft Lot)",
-   "Single Family Home, Super Clean / Rent Ready, New A/C, New Water Heater,"
-  ],
-  "source": "Shark",
-  "ask": 444999,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2110-nw-131st-st-miami-fl-33167.jpg"
- },
- {
-  "addr": "733 W 35th St, Hialeah, FL 33012",
-  "city": "Hialeah",
-  "county": "Miami-Dade",
-  "wholesale": 467900,
-  "arv": "640,000",
-  "specs": [
-   "4 Beds / 1 Bath (Potential 2nd Bath), 1,376 Sq Ft",
-   "CBS Single Family Home, Cosmetic Renovations Needed, Spacious Family"
-  ],
-  "source": "Shark",
-  "ask": 492900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/733-w-35th-st-hialeah-fl-33012.jpg"
- },
- {
-  "addr": "2755 NW 164th Terrace, Miami Gardens, FL 33054",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 412000,
-  "arv": "575,000",
-  "specs": [
-   "4 Beds / 3 Baths, 1,200 Sq Ft (11,340 Sq Ft Lot)",
-   "Single Family Home, Roof 2012, A/C 2015, Septic 2016, PVC Plumbing,"
-  ],
-  "source": "Shark",
-  "ask": 437000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2755-nw-164th-terrace-miami-gardens-fl-33054.jpg"
- },
- {
-  "addr": "6500 SW 128th Street, Pinecrest, FL 33156",
-  "city": "Pinecrest",
-  "county": "Miami-Dade",
-  "wholesale": 3100000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 2,159 Sq Ft (37,897 Sq Ft Lot)",
-   "Single Family Home, Fenced Yard, Vacant"
-  ],
-  "source": "Shark",
-  "ask": 3210000,
-  "img": ""
- },
- {
-  "addr": "3091 NW 58th Street, Miami, FL 33142",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 339900,
-  "arv": "530,000–$550,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,454 Sq Ft",
-   "CBS Single Family Home, Interior & Exterior Renovation Needed (Kitchen,"
-  ],
-  "source": "Shark",
-  "ask": 364900,
-  "img": ""
- },
- {
-  "addr": "2322, Homestead, FL 33035",
-  "city": "Homestead",
-  "county": "Miami-Dade",
-  "wholesale": 182000,
-  "arv": "280,000",
-  "specs": [
-   "2 Beds / 2.5 Baths, 1,065 Sq Ft",
-   "Lakefront Townhouse (Gated Community), Major Value-Add Opportunity"
-  ],
-  "source": "Shark",
-  "ask": 207000,
-  "img": ""
- },
- {
-  "addr": "22 Avenue, Miami Gardens, FL\r\n\r\n20510",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 345000,
-  "arv": "575,000",
-  "specs": [
-   "3 Beds / 1 Bath (Room to Add 2nd Bath in Laundry Room)",
-   "Single Family Home (Next to Hard Rock Stadium), Renovation Needed (Est."
-  ],
-  "source": "Shark",
-  "ask": 370000,
-  "img": ""
- },
- {
-  "addr": "19 Terrace, Miami, FL 33145",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 709900,
-  "arv": "950,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,291 Sq Ft",
-   "Single Family Home (Shenandoah)"
-  ],
-  "source": "Shark",
-  "ask": 734900,
-  "img": ""
- },
- {
-  "addr": "5010 NW 1st Avenue, Miami, FL 33127",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 829900,
-  "arv": "",
-  "specs": [
-   "Duplex | 2 Units, 4 Beds / 2 Baths Total, 1,576 Sq Ft",
-   "Tenant Occupied (M2M & Section 8 in Place), Current Rent $2,000/Mo, Fast"
-  ],
-  "source": "Shark",
-  "ask": 859900,
-  "img": ""
- },
- {
-  "addr": "8065 SW 205th Terrace, Cutler Bay, FL 33189",
-  "city": "Cutler Bay",
-  "county": "Miami-Dade",
-  "wholesale": 599900,
-  "arv": "825,000",
-  "specs": [
-   "4 Beds / 2 Baths, 1,978 Sq Ft",
-   "Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 624900,
-  "img": ""
- },
- {
-  "addr": "17151 NW 42nd Place, Miami Gardens, FL 33055",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 525000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,222 Sq Ft",
-   "CBS Single Family Home, Roof 2021"
-  ],
-  "source": "Shark",
-  "ask": 550000,
-  "img": ""
- },
- {
-  "addr": "88 SW 50th Terrace, Miami, FL 33165",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 585000,
-  "arv": "890,000",
-  "specs": [
-   "Fourplex | Configured as 4 Units (One 2/2 + 3 Efficiencies), 2,393 Sq Ft",
-   "Impact Windows, Roof 2006, A/C 2015, Shared Water/Electric Meter, Light"
-  ],
-  "source": "Shark",
-  "ask": 610000,
-  "img": ""
- },
- {
-  "addr": "221 NW 18th Court, Miami, FL 33125",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 379000,
-  "arv": "620,000",
-  "specs": [
-   "Duplex | 2 Units, 2 Beds / 2 Baths Total, 900 Sq Ft",
-   "CBS Construction, Zoned T3-O, New Roof Needed, Tenant Occupied (M2M Until"
-  ],
-  "source": "Shark",
-  "ask": 404000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/221-nw-18th-court-miami-fl-33125.jpg"
- },
- {
-  "addr": "16th St, Miami, FL 33155",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 597000,
-  "arv": "",
-  "specs": [
-   "1,791 Sq Ft",
-   "CBS Construction"
-  ],
-  "source": "Shark",
-  "ask": 622000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/16th-st-miami-fl-33155.jpg"
- },
- {
-  "addr": "768 SW 5th Ter, Florida City, FL",
-  "city": "Florida City",
-  "county": "Miami-Dade",
-  "wholesale": 320000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,211 Sq Ft",
-   "Rehab Special (Needs Work)"
-  ],
-  "source": "Shark",
-  "ask": 345000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/768-sw-5th-ter-florida-city-fl.jpg"
- },
- {
-  "addr": "18210 NW 5th Ave, Miami Gardens, FL 33169",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 429900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 1,866 Sq Ft • Single Family Home, Family Room, Eat-In"
-  ],
-  "source": "Shark",
-  "ask": 454900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/18210-nw-5th-ave-miami-gardens-fl-33169.jpg"
- },
- {
-  "addr": "2940 NW 12th St, Miami, FL 33125",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 89900,
-  "arv": "",
-  "specs": [
-   "Vacant Land"
-  ],
-  "source": "Shark",
-  "ask": 114900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2940-nw-12th-st-miami-fl-33125.jpg"
- },
- {
-  "addr": "138th St, North Miami, FL 33161",
-  "city": "North Miami",
-  "county": "Miami-Dade",
-  "wholesale": 345000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1.5 Baths",
-   "Garage (Great Condition)"
-  ],
-  "source": "Shark",
-  "ask": 370000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/138th-st-north-miami-fl-33161.jpg"
- },
- {
-  "addr": "13471 Southwest 266th Street, Homestead, FL 33032",
-  "city": "Homestead",
-  "county": "Miami-Dade",
-  "wholesale": 269000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,242 Sq Ft",
-   "Carport, Zoned RU-1, Flood Zone X, Fire Damage in Laundry Area,"
-  ],
-  "source": "Shark",
-  "ask": 294000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/13471-southwest-266th-street-homestead-fl-33032.jpg"
- },
- {
-  "addr": "10482 NW 78th Terrace, Doral, FL 33178",
-  "city": "Doral",
-  "county": "Miami-Dade",
-  "wholesale": 654900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2.5 Baths, 1,910 Sq Ft",
-   "Built 2017, Garage, HOA $340/Mo (No Special Assessments), Small Roof Leak"
-  ],
-  "source": "Shark",
-  "ask": 679900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/10482-nw-78th-terrace-doral-fl-33178.jpg"
- },
- {
-  "addr": "1667 NW 67th St, Miami, FL 33147",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 299990,
-  "arv": "",
-  "specs": [
-   "3 Beds / 3.5 Baths, 1,652 Sq Ft",
-   "CBS Construction, Currently Configured as 2/2.5 Unit + Separate 1/1 Unit,"
-  ],
-  "source": "Shark",
-  "ask": 324990,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1667-nw-67th-st-miami-fl-33147.jpg"
- },
- {
-  "addr": "13601 NW 2nd Ave, Miami, FL 33168",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 789900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths (Main House: 3/2 Main Floor + 1/1 Top Floor; Separate",
-   "Pool Home w/ Guest House, Tile Roof, Central A/C (Compressor Missing /"
-  ],
-  "source": "Shark",
-  "ask": 819900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/13601-nw-2nd-ave-miami-fl-33168.jpg"
- },
- {
-  "addr": "575 NW 134th St, North Miami, FL 33168",
-  "city": "North Miami",
-  "county": "Miami-Dade",
-  "wholesale": 339900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,205 Sq Ft",
-   "Single Family Home, Rehab Opportunity, New Roof Needed"
-  ],
-  "source": "Shark",
-  "ask": 364900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/575-nw-134th-st-north-miami-fl-33168.jpg"
- },
- {
-  "addr": "Homestead, FL 33033",
-  "city": "Homestead",
-  "county": "Miami-Dade",
-  "wholesale": 435000,
-  "arv": "58k",
-  "specs": [
-   "4 Bed / 3 Bath · 2,329 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 460000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/homestead-fl-33033.jpg"
- },
- {
-  "addr": "Miami, FL 33161",
-  "city": "Miami",
-  "county": "Miami-Dade",
-  "wholesale": 579900,
-  "arv": "7k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,544 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 604900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/miami-fl-33161.jpg"
- },
- {
-  "addr": "Miami Gardens, FL 33169",
-  "city": "Miami Gardens",
-  "county": "Miami-Dade",
-  "wholesale": 450000,
-  "arv": "56k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,669 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 475000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/miami-gardens-fl-33169.jpg"
- },
- {
-  "addr": "Florida City, FL 33034",
-  "city": "Florida City",
-  "county": "Miami-Dade",
-  "wholesale": 198000,
-  "arv": "299k",
-  "specs": [
-   "2 Bed / 1 Bath · 782 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 223000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/florida-city-fl-33034.jpg"
- },
- {
-  "addr": "950 Arizona Ave, Fort Lauderdale, FL 33312",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 384900,
-  "arv": "540,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,818 Sq Ft (8,751 Sq Ft Lot)",
-   "Built 1956, Single Family Home, Roof 2019, HVAC 2023, Clean but Dated /"
-  ],
-  "source": "Shark",
-  "ask": 409900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/950-arizona-ave-fort-lauderdale-fl-33312.jpg"
- },
- {
-  "addr": "11201 NW 14th St, Plantation, FL 33323",
-  "city": "Plantation",
-  "county": "Broward",
-  "wholesale": 1850000,
-  "arv": "",
-  "specs": [
-   "5 Beds / 4.5 Baths, 5,004 Sq Ft (0.95 Acres / 7,118 Sq Ft Total)",
-   "Built 1996, Single-Story Custom CBS Home (Singh Plat Gated Community),"
-  ],
-  "source": "Shark",
-  "ask": 1940000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/11201-nw-14th-st-plantation-fl-33323.jpg"
- },
- {
-  "addr": "2757 NW 116th Ter, Coral Springs, FL",
-  "city": "Coral Springs",
-  "county": "Broward",
-  "wholesale": 610000,
-  "arv": "915,000–$950,000",
-  "specs": [
-   "4 Beds / 2 Baths, 2,706 Sq Ft (12,500 Sq Ft Lot)",
-   "Single Family Pool Home, Barrel Tile Roof 2001, Oversized 2-Car Garage,"
-  ],
-  "source": "Shark",
-  "ask": 635000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2757-nw-116th-ter-coral-springs-fl.jpg"
- },
- {
-  "addr": "7341 Polk St, Hollywood, FL 33024",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 385000,
-  "arv": "520,000–$540,000",
-  "specs": [
-   "3 Beds / 2 Baths (Main House 2/1 + Attached 1/1), 1,302 Sq Ft",
-   "CBS Construction, Roof ~3 Yrs, Spacious Fenced Backyard"
-  ],
-  "source": "Shark",
-  "ask": 410000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/7341-polk-st-hollywood-fl-33024.jpg"
- },
- {
-  "addr": "2236 Raleigh St, Hollywood, FL 33020",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 289900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath, 927 Sq Ft",
-   "Single Family Home, Rehab Needed"
-  ],
-  "source": "Shark",
-  "ask": 314900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2236-raleigh-st-hollywood-fl-33020.jpg"
- },
- {
-  "addr": "892 NW 66th Ave, Plantation, FL 33317",
-  "city": "Plantation",
-  "county": "Broward",
-  "wholesale": 609900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,704 Sq Ft (13,100 Sq Ft Lot)",
-   "Single Family Home, Needs Rehab"
-  ],
-  "source": "Shark",
-  "ask": 634900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/892-nw-66th-ave-plantation-fl-33317.jpg"
- },
- {
   "addr": "561 SW 75th Ter, Plantation, FL 33317",
   "city": "Plantation",
   "county": "Broward",
@@ -1210,20 +1021,6 @@
   "source": "Shark",
   "ask": 775000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/561-sw-75th-ter-plantation-fl-33317.jpg"
- },
- {
-  "addr": "995 NW 67th Ave, Margate, FL 33063",
-  "city": "Margate",
-  "county": "Broward",
-  "wholesale": 269900,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths, 1,587 Sq Ft",
-   "Single Family Home (55+ Community), Clean / Outdated, Potential Market"
-  ],
-  "source": "Shark",
-  "ask": 294900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/995-nw-67th-ave-margate-fl-33063.jpg"
  },
  {
   "addr": "8 St, Fort Lauderdale, FL 33312",
@@ -1266,34 +1063,6 @@
   "source": "Shark",
   "ask": 269900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2070-nw-5th-ter-pompano-beach-fl-33060.jpg"
- },
- {
-  "addr": "5531 SW 44th Ave, Fort Lauderdale, FL 33314",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 389900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2.5 Baths, 1,648 Sq Ft",
-   "Single Family Home, Impact Windows (Approx. 2 Yrs), Brand-New PVC Fence,"
-  ],
-  "source": "Shark",
-  "ask": 414900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5531-sw-44th-ave-fort-lauderdale-fl-33314.jpg"
- },
- {
-  "addr": "2809 NE 9th Ave, Wilton Manors, FL 33334",
-  "city": "Wilton Manors",
-  "county": "Broward",
-  "wholesale": 549900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,280 Sq Ft",
-   "Single Family Home, Potential Market Rent $3,500/Mo"
-  ],
-  "source": "Shark",
-  "ask": 574900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2809-ne-9th-ave-wilton-manors-fl-33334.jpg"
  },
  {
   "addr": "2964 NE 12th Ave, Pompano Beach, FL 33064",
@@ -1342,20 +1111,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/3007-n-oakland-forest-dr-oakland-park-fl-33309.jpg"
  },
  {
-  "addr": "440 NW 15th Ave, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 269900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,090 Sq Ft",
-   "Single Family Home, Renovated in 2019 (Kitchen, Baths, Water Heater,"
-  ],
-  "source": "Shark",
-  "ask": 294900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/440-nw-15th-ave-fort-lauderdale-fl-33311.jpg"
- },
- {
   "addr": "7813 Kimberly Blvd, North Lauderdale, FL 33068",
   "city": "North Lauderdale",
   "county": "Broward",
@@ -1377,7 +1132,7 @@
   "arv": "560,000",
   "specs": [
    "3 Beds / 2.5 Baths, 2,265 Sq Ft",
-   "Two-Story CBS Townhouse (Guard-Gated – Tuscany at Heron Bay), 2-Car"
+   "Two-Story CBS Townhouse (Guard-Gated \u2013 Tuscany at Heron Bay), 2-Car"
   ],
   "source": "Shark",
   "ask": 434900,
@@ -1438,20 +1193,6 @@
   "source": "Shark",
   "ask": 630000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/x-nw-58th-ave-coral-springs-fl-33067.jpg"
- },
- {
-  "addr": "8831 SW 21st St, Hollywood, FL 33025",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 380000,
-  "arv": "490,000",
-  "specs": [
-   "3 Beds + Den / 2 Baths (Reported; Upstairs: 3/2 w/ Jacuzzi; Downstairs: 1",
-   "Two-Story Single Family Home, Separate Living, Dining & Family Rooms,"
-  ],
-  "source": "Shark",
-  "ask": 405000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8831-sw-21st-st-hollywood-fl-33025.jpg"
  },
  {
   "addr": "401 N 62nd Ave, Hollywood, FL 33024",
@@ -1524,20 +1265,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/xxx-nw-40th-ct-miramar-fl-33023.jpg"
  },
  {
-  "addr": "1432 NW 7th Ter, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 375000,
-  "arv": "530,000",
-  "specs": [
-   "3 Beds / 2 Baths",
-   "Single Family Home (Progresso), Walking Distance to Wilton Manors, Roof"
-  ],
-  "source": "Shark",
-  "ask": 400000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1432-nw-7th-ter-fort-lauderdale-fl-33311.jpg"
- },
- {
   "addr": "723 NW 15th Ter, Fort Lauderdale, FL 33311",
   "city": "Fort Lauderdale",
   "county": "Broward",
@@ -1556,7 +1283,7 @@
   "city": "Miramar",
   "county": "Broward",
   "wholesale": 329900,
-  "arv": "400,000–$410,000",
+  "arv": "400,000\u2013$410,000",
   "specs": [
    "3 Beds / 1 Bath, 1,016 Sq Ft",
    "CBS Single Family Home, Renovations & Interior Updates Needed, Estimated"
@@ -1578,20 +1305,6 @@
   "source": "Shark",
   "ask": 274900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/9-nw-46th-st-tamarac-fl-33319.jpg"
- },
- {
-  "addr": "142 NW 8th Ave, Dania Beach, FL 33004",
-  "city": "Dania Beach",
-  "county": "Broward",
-  "wholesale": 399000,
-  "arv": "515,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,288 Sq Ft (Listed) / 1,439 Sq Ft Living Area",
-   "CBS Single Family Home, 1-Car Garage, Hurricane Shutters, Updated"
-  ],
-  "source": "Shark",
-  "ask": 424000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/142-nw-8th-ave-dania-beach-fl-33004.jpg"
  },
  {
   "addr": "4340 NW 110th Ave, Coral Springs, FL 33065",
@@ -1622,20 +1335,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2600-nw-124th-ave-coral-springs-fl-33065.jpg"
  },
  {
-  "addr": "240 SW 18th St, Pompano Beach, FL 33060",
-  "city": "Pompano Beach",
-  "county": "Broward",
-  "wholesale": 589900,
-  "arv": "750,000–$800,000",
-  "specs": [
-   "3 Beds / 2 Baths, 2,084 Sq Ft (10,194 Sq Ft Lot)",
-   "CBS Single Family Pool Home, Private Swimming Pool, Older Roof (No"
-  ],
-  "source": "Shark",
-  "ask": 614900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/240-sw-18th-st-pompano-beach-fl-33060.jpg"
- },
- {
   "addr": "1600 W River Dr, Margate, FL 33063",
   "city": "Margate",
   "county": "Broward",
@@ -1664,20 +1363,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/510-nw-13th-st-fort-lauderdale-fl-33311.jpg"
  },
  {
-  "addr": "00 NW 92nd Ave, Tamarac, FL 33321",
-  "city": "Tamarac",
-  "county": "Broward",
-  "wholesale": 349900,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths + Den (Potential 3rd Bed), 1,517 Sq Ft Reported / 1,366",
-   "CBS Single Family Home, 1-Car Garage, Barrel Tile Roof (2004), Bathroom"
-  ],
-  "source": "Shark",
-  "ask": 374900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/00-nw-92nd-ave-tamarac-fl-33321.jpg"
- },
- {
   "addr": "3440 SW 39th Ave, West Park, FL 33023",
   "city": "West Park",
   "county": "Broward",
@@ -1690,105 +1375,6 @@
   "source": "Shark",
   "ask": 472700,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/3440-sw-39th-ave-west-park-fl-33023.jpg"
- },
- {
-  "addr": "219 NW 40th Ct, Oakland Park, FL 33309",
-  "city": "Oakland Park",
-  "county": "Broward",
-  "wholesale": 701900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths Total (Unit 1: 2/1 $1,350/Mo; Unit 2: 1/1 $1,400/Mo;",
-   "Triplex (3 Units), Fully Renovated / Turnkey, Updated Kitchens w/ Granite"
-  ],
-  "source": "Shark",
-  "ask": 726900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/219-nw-40th-ct-oakland-park-fl-33309.jpg"
- },
- {
-  "addr": "8941 NW 24th Ct, Sunrise, FL 33322",
-  "city": "Sunrise",
-  "county": "Broward",
-  "wholesale": 459900,
-  "arv": "650,000",
-  "specs": [
-   "4 Beds / 1 Bath, 1,819 Sq Ft",
-   "Single Family Home, Est. Rent $4,250/Mo"
-  ],
-  "source": "Shark",
-  "ask": 484900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8941-nw-24th-ct-sunrise-fl-33322.jpg"
- },
- {
-  "addr": "4331 SW 32nd Ct, West Park, FL 33023",
-  "city": "West Park",
-  "county": "Broward",
-  "wholesale": 339000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath (Easy to Add a Bed & Bath), 1,324 Sq Ft Total",
-   "One-Story CBS Single Family Home (Lake Forest), Corner Lot (Mature Shade",
-   "Comps: Avg Sold Comp $512,667; 3110 SW 34th Ave (3/2, 1,050 Sq Ft,"
-  ],
-  "source": "Shark",
-  "ask": 364000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4331-sw-32nd-ct-west-park-fl-33023.jpg"
- },
- {
-  "addr": "5741 NE 19th Ter, Fort Lauderdale, FL 33308",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 679900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,823 Sq Ft",
-   "Single Family Pool Home, Private In-Ground Pool, Spacious 2-Car Garage,"
-  ],
-  "source": "Shark",
-  "ask": 704900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5741-ne-19th-ter-fort-lauderdale-fl-33308.jpg"
- },
- {
-  "addr": "6960 NW 8th Ct, Margate, FL 33063",
-  "city": "Margate",
-  "county": "Broward",
-  "wholesale": 399000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,756 Sq Ft",
-   "CBS Single Family Home, Roof 2023, New Central A/C"
-  ],
-  "source": "Shark",
-  "ask": 424000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6960-nw-8th-ct-margate-fl-33063.jpg"
- },
- {
-  "addr": "6241 NW 20th St, Sunrise, FL 33313",
-  "city": "Sunrise",
-  "county": "Broward",
-  "wholesale": 304999,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 864 Sq Ft",
-   "Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 329999,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6241-nw-20th-st-sunrise-fl-33313.jpg"
- },
- {
-  "addr": "260 NE 53rd Ct, Oakland Park, FL 33334",
-  "city": "Oakland Park",
-  "county": "Broward",
-  "wholesale": 314900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath, 1,223 Sq Ft",
-   "Single Family Home (Corner Lot), Carport, Roof 2017, A/C 2015"
-  ],
-  "source": "Shark",
-  "ask": 339900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/260-ne-53rd-ct-oakland-park-fl-33334.jpg"
  },
  {
   "addr": "4709 NW 48th Ter, Tamarac, FL 33319",
@@ -1805,78 +1391,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/4709-nw-48th-ter-tamarac-fl-33319.jpg"
  },
  {
-  "addr": "5522 NW 41st Ave, Coconut Creek, FL 33073",
-  "city": "Coconut Creek",
-  "county": "Broward",
-  "wholesale": 479000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths, 2,256 Sq Ft",
-   "Two-Story CBS Single Family Pool Home (Winston Park), Private Pool, 2-Car"
-  ],
-  "source": "Shark",
-  "ask": 504000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5522-nw-41st-ave-coconut-creek-fl-33073.jpg"
- },
- {
-  "addr": "9510 Ashley Drive, Miramar, FL 33025",
-  "city": "Miramar",
-  "county": "Broward",
-  "wholesale": 449000,
-  "arv": "600,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,875 Sq Ft",
-   "Single Family Home, 2-Car Garage, Roof 2022, Impact Windows & Doors,"
-  ],
-  "source": "Shark",
-  "ask": 474000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/9510-ashley-drive-miramar-fl-33025.jpg"
- },
- {
-  "addr": "47 Ave, West Park, FL 33023",
-  "city": "West Park",
-  "county": "Broward",
-  "wholesale": 365000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath",
-   "CBS Single Family Home, Roof 2016, Central A/C Good, Accordion Hurricane",
-   "Comps: 3150 SW 39 Ave Sold $518,000; 3751 SW 31 Dr Sold $480,000"
-  ],
-  "source": "Shark",
-  "ask": 390000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/47-ave-west-park-fl-33023.jpg"
- },
- {
-  "addr": "6660 Arthur St, Hollywood, FL 33024",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 389900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 1,432 Sq Ft",
-   "CBS Single Family Pool Home, Pool",
-   "Closed Comps: Around $610,000"
-  ],
-  "source": "Shark",
-  "ask": 414900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6660-arthur-st-hollywood-fl-33024.jpg"
- },
- {
-  "addr": "308 NW 27th St, Wilton Manors, FL 33311",
-  "city": "Wilton Manors",
-  "county": "Broward",
-  "wholesale": 521900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths + Bonus Room (Potential 4th Bed Conversion Subject to",
-   "Single-Story Concrete & Stucco Home, Covered Carport, Impact Windows,"
-  ],
-  "source": "Shark",
-  "ask": 546900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/308-nw-27th-st-wilton-manors-fl-33311.jpg"
- },
- {
   "addr": "1016 Wyoming Ave, Fort Lauderdale, FL 33312",
   "city": "Fort Lauderdale",
   "county": "Broward",
@@ -1891,90 +1405,6 @@
   "source": "Shark",
   "ask": 434900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1016-wyoming-ave-fort-lauderdale-fl-33312.jpg"
- },
- {
-  "addr": "4561 NW 79th Ave, Lauderhill, FL 33351",
-  "city": "Lauderhill",
-  "county": "Broward",
-  "wholesale": 402500,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2.5 Baths, 1,798 Sq Ft (12,466 Sq Ft Lot)",
-   "Lakefront Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 427500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4561-nw-79th-ave-lauderhill-fl-33351.jpg"
- },
- {
-  "addr": "41 Way, Coconut Creek, FL 33073",
-  "city": "Coconut Creek",
-  "county": "Broward",
-  "wholesale": 549900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths, 2,308 Sq Ft",
-   "Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 574900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/41-way-coconut-creek-fl-33073.jpg"
- },
- {
-  "addr": "2X NW 7th Ct, Fort Lauderdale, FL 33311",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 339900,
-  "arv": "",
-  "specs": [
-   "5 Beds / 3 Baths, 1,950 Sq Ft",
-   "Single Family Home, Needs Minor Updates"
-  ],
-  "source": "Shark",
-  "ask": 364900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2x-nw-7th-ct-fort-lauderdale-fl-33311.jpg"
- },
- {
-  "addr": "2443 Bimini Ln, Fort Lauderdale, FL 33312",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 739000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths, 1,545 Sq Ft",
-   "CBS Waterfront Pool Home (Lauderdale Isles), Pool, Water Access, Rehab"
-  ],
-  "source": "Shark",
-  "ask": 764000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2443-bimini-ln-fort-lauderdale-fl-33312.jpg"
- },
- {
-  "addr": "4920 W Broward Blvd, Plantation, FL 33317",
-  "city": "Plantation",
-  "county": "Broward",
-  "wholesale": 999900,
-  "arv": "",
-  "specs": [
-   "5 Beds / 4 Baths, 4,300 Sq Ft",
-   "Single Family Pool Home"
-  ],
-  "source": "Shark",
-  "ask": 1029900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4920-w-broward-blvd-plantation-fl-33317.jpg"
- },
- {
-  "addr": "606 Columbus Pkwy, Hollywood, FL 33021",
-  "city": "Hollywood",
-  "county": "Broward",
-  "wholesale": 469900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,412 Sq Ft",
-   "Single Family Home, Potential Market Rent $5,000/Mo"
-  ],
-  "source": "Shark",
-  "ask": 494900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/606-columbus-pkwy-hollywood-fl-33021.jpg"
  },
  {
   "addr": "10651 SW 27th St, Davie, FL 33328",
@@ -2035,63 +1465,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2933-ne-1st-ave-wilton-manors-fl-33334.jpg"
  },
  {
-  "addr": "6601 SW 6th St, Pembroke Pines, FL 33023",
-  "city": "Pembroke Pines",
-  "county": "Broward",
-  "wholesale": 219900,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath, 572 Sq Ft",
-   "CBS Single Family Home, Cosmetic Work Noted, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 244900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6601-sw-6th-st-pembroke-pines-fl-33023.jpg"
- },
- {
-  "addr": "19 Ct, North Lauderdale, FL 33068",
-  "city": "North Lauderdale",
-  "county": "Broward",
-  "wholesale": 309500,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2.5 Baths, 1,568 Sq Ft",
-   "CBS Townhome, Built 2007, Central A/C, Recently Appraised at $338,000"
-  ],
-  "source": "Shark",
-  "ask": 334500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/19-ct-north-lauderdale-fl-33068.jpg"
- },
- {
-  "addr": "212 SE 5th St, Dania Beach, FL 33004",
-  "city": "Dania Beach",
-  "county": "Broward",
-  "wholesale": 170000,
-  "arv": "",
-  "specs": [
-   "Vacant Land (8,142 Sq Ft)",
-   "Zoned RS-6000 (Single-Family Residential), No Utilities"
-  ],
-  "source": "Shark",
-  "ask": 195000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/212-se-5th-st-dania-beach-fl-33004.jpg"
- },
- {
-  "addr": "XX SW 7th St, Margate, FL 33068",
-  "city": "Margate",
-  "county": "Broward",
-  "wholesale": 339000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths (Originally 3/2 w/ Enclosed Carport Converted to 4th",
-   "CBS Single Family Pool Home, Pool, Roof 2006",
-   "Comps: 5505 SW 9th St Sold $515,000 (No Pool); 5160 SW 8th St Sold"
-  ],
-  "source": "Shark",
-  "ask": 364000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/xx-sw-7th-st-margate-fl-33068.jpg"
- },
- {
   "addr": "9 Sheridan St, Hollywood, FL 33020",
   "city": "Hollywood",
   "county": "Broward",
@@ -2099,115 +1472,12 @@
   "arv": "",
   "specs": [
    "2 Beds / 1 Bath, 542 Sq Ft",
-   "Single Family Home, Roof 10 Yrs, Occupied (Squatter — Court Hearing Dec",
+   "Single Family Home, Roof 10 Yrs, Occupied (Squatter \u2014 Court Hearing Dec",
    "Comps: 2220 Hope St (2/1, 888 Sq Ft) Sold $380,000"
   ],
   "source": "Shark",
   "ask": 274900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/9-sheridan-st-hollywood-fl-33020.jpg"
- },
- {
-  "addr": "Pompano Beach, FL 33060",
-  "city": "Pompano Beach",
-  "county": "Broward",
-  "wholesale": 619900,
-  "arv": "75k",
-  "specs": [
-   "3 Bed / 2 Bath · 2,084 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 644900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/pompano-beach-fl-33060.jpg"
- },
- {
-  "addr": "Miramar, FL 33025",
-  "city": "Miramar",
-  "county": "Broward",
-  "wholesale": 459000,
-  "arv": "6k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,616 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 484000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/miramar-fl-33025.jpg"
- },
- {
-  "addr": "West Park, FL 33023",
-  "city": "West Park",
-  "county": "Broward",
-  "wholesale": 349000,
-  "arv": "45k",
-  "specs": [
-   "3 Bed / 1 Bath · 1,020 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 374000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/west-park-fl-33023.jpg"
- },
- {
-  "addr": "Fort Lauderdale, FL 33308",
-  "city": "Fort Lauderdale",
-  "county": "Broward",
-  "wholesale": 439900,
-  "arv": "575k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 464900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/fort-lauderdale-fl-33308.jpg"
- },
- {
-  "addr": "8350 NW 52nd Ter, 301, Doral, FL 33166",
-  "city": "Margate",
-  "county": "Broward",
-  "wholesale": 49900,
-  "arv": "1k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 74900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8350-nw-52nd-ter-301-doral-fl-33166.jpg"
- },
- {
-  "addr": "15427 San Diego Dr, Loxahatchee Groves, FL 33470",
-  "city": "Loxahatchee Groves",
-  "county": "Palm Beach",
-  "wholesale": 329900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,271 Sq Ft (16,909 Sq Ft / Approx. 0.39-Acre Lot)",
-   "Ranch-Style Concrete Block Single Family Home, Renovated Kitchen & Baths,"
-  ],
-  "source": "Shark",
-  "ask": 354900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/15427-san-diego-dr-loxahatchee-groves-fl-33470.jpg"
- },
- {
-  "addr": "815 South Rd, Boynton Beach, FL 33435",
-  "city": "Boynton Beach",
-  "county": "Palm Beach",
-  "wholesale": 620000,
-  "arv": "875,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,787 Sq Ft",
-   "East Boynton Beach (Harbor Estates), Corner Lot, Pool Potential, Boat &"
-  ],
-  "source": "Shark",
-  "ask": 645000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/815-south-rd-boynton-beach-fl-33435.jpg"
- },
- {
-  "addr": "7160 NW 4th Ave, Boca Raton, FL 33487",
-  "city": "Boca Raton",
-  "county": "Palm Beach",
-  "wholesale": 679000,
-  "arv": "990,000–$1,100,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,659 Sq Ft Living (2,200 Sq Ft Total / 10,193 Sq Ft",
-   "Single Family Pool Home, Private Swimming Pool, 480 Sq Ft Finished"
-  ],
-  "source": "Shark",
-  "ask": 704000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/7160-nw-4th-ave-boca-raton-fl-33487.jpg"
  },
  {
   "addr": "1232 NW 19th Ter, Delray Beach, FL 33445",
@@ -2238,20 +1508,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/607-el-vedado-west-palm-beach-fl-33405.jpg"
  },
  {
-  "addr": "810 30th Ct, West Palm Beach, FL 33407",
-  "city": "West Palm Beach",
-  "county": "Palm Beach",
-  "wholesale": 359990,
-  "arv": "",
-  "specs": [
-   "5 Beds / 2 Baths, 2,228 Sq Ft",
-   "CBS Single Family Home, New A/C (Roof & A/C Updates Recommended), Needs"
-  ],
-  "source": "Shark",
-  "ask": 384990,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/810-30th-ct-west-palm-beach-fl-33407.jpg"
- },
- {
   "addr": "4704 Melaleuca Lane, Lake Worth Beach, FL 33461",
   "city": "Lake Worth Beach",
   "county": "Palm Beach",
@@ -2273,25 +1529,11 @@
   "arv": "",
   "specs": [
    "2,663 Sq Ft (12,123 Sq Ft Lot)",
-   "CBS Single Family Home, Roof 13 Yrs, A/C 13 Yrs, Water Heater 6–10 Yrs,"
+   "CBS Single Family Home, Roof 13 Yrs, A/C 13 Yrs, Water Heater 6\u201310 Yrs,"
   ],
   "source": "Shark",
   "ask": 830000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/929-cedar-cove-rd-wellington-fl-33414.jpg"
- },
- {
-  "addr": "1730 NW 4th Ave, Boca Raton, FL 33432",
-  "city": "Boca Raton",
-  "county": "Palm Beach",
-  "wholesale": 265000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2.5 Baths, 1,250 Sq Ft",
-   "CBS Townhouse, HOA $450/Mo, Needs Remodeling / Offered As-Is, Escrow"
-  ],
-  "source": "Shark",
-  "ask": 290000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1730-nw-4th-ave-boca-raton-fl-33432.jpg"
  },
  {
   "addr": "698 NW 7th Ave, Boca Raton, FL 33486",
@@ -2351,161 +1593,6 @@
   "source": "Shark",
   "ask": 715000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/120-se-35th-ave-boynton-beach-fl-33435.jpg"
- },
- {
-  "addr": "15182 Steffen Ln, Loxahatchee, FL 33470",
-  "city": "Loxahatchee",
-  "county": "Palm Beach",
-  "wholesale": 756500,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 1,996 Sq Ft (5-Acre Lot)",
-   "Single Family Pool Home, Screened Pool, 6-Stall Pole Barn, Chicken Coop &"
-  ],
-  "source": "Shark",
-  "ask": 786500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/15182-steffen-ln-loxahatchee-fl-33470.jpg"
- },
- {
-  "addr": "328 NW 6th Ave, Delray Beach, FL 33444",
-  "city": "Delray Beach",
-  "county": "Palm Beach",
-  "wholesale": 415000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths + Den, 1,791 Sq Ft",
-   "Built 1961, Single Family Pool Home, Private Swimming Pool, Full"
-  ],
-  "source": "Shark",
-  "ask": 440000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/328-nw-6th-ave-delray-beach-fl-33444.jpg"
- },
- {
-  "addr": "1489 W 34th St, Riviera Beach, FL 33404",
-  "city": "Riviera Beach",
-  "county": "Palm Beach",
-  "wholesale": 209900,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath, 1,008 Sq Ft",
-   "Single Family Home (Palm Beach County), Public Sewer"
-  ],
-  "source": "Shark",
-  "ask": 234900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1489-w-34th-st-riviera-beach-fl-33404.jpg"
- },
- {
-  "addr": "632 SW 13th St, Belle Glade, FL 33430",
-  "city": "Belle Glade",
-  "county": "Palm Beach",
-  "wholesale": 232000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,488 Sq Ft (11,325 Sq Ft Lot)",
-   "CBS Single Family Home (Palm Beach County), Public Sewer"
-  ],
-  "source": "Shark",
-  "ask": 257000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/632-sw-13th-st-belle-glade-fl-33430.jpg"
- },
- {
-  "addr": "1740 11th Avenue N, Lake Worth Beach, FL 33460",
-  "city": "Lake Worth Beach",
-  "county": "Palm Beach",
-  "wholesale": 469900,
-  "arv": "",
-  "specs": [
-   "4 Units | 4 Beds / 2 Baths (Configured as 3/2 & 3/1 in Main House + Rear",
-   "CBS Construction, Roof ~10 Yrs, Wall-Unit A/C (No Central Air), Detached"
-  ],
-  "source": "Shark",
-  "ask": 494900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1740-11th-avenue-n-lake-worth-beach-fl-33460.jpg"
- },
- {
-  "addr": "XXX Ruby Street, Boca Raton, FL 33432",
-  "city": "Boca Raton",
-  "county": "Palm Beach",
-  "wholesale": 350000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath, 640 Sq Ft",
-   "CBS Single Family Home, Roof 9 Yrs, Tenant Occupied (Month-to-Month /"
-  ],
-  "source": "Shark",
-  "ask": 375000,
-  "img": ""
- },
- {
-  "addr": "1001 W 4th St, Riviera Beach, FL 33404",
-  "city": "Riviera Beach",
-  "county": "Palm Beach",
-  "wholesale": 239900,
-  "arv": "340,000",
-  "specs": [
-   "2 Beds / 1 Bath, 1,464 Sq Ft",
-   "Concrete / Stucco Single Family Home (Palm Beach County), Roof 9 Yrs,"
-  ],
-  "source": "Shark",
-  "ask": 264900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1001-w-4th-st-riviera-beach-fl-33404.jpg"
- },
- {
-  "addr": "9114 Chrysanthemum Dr, Boynton Beach, FL 33472",
-  "city": "Boynton Beach",
-  "county": "Palm Beach",
-  "wholesale": 295000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 2 Baths, 960 Sq Ft",
-   "Lakefront, Est. Rent $2,763/Mo"
-  ],
-  "source": "Shark",
-  "ask": 320000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/9114-chrysanthemum-dr-boynton-beach-fl-33472.jpg"
- },
- {
-  "addr": "1316 SW Ave D, Belle Glade, FL 33430",
-  "city": "Belle Glade",
-  "county": "Palm Beach",
-  "wholesale": 105000,
-  "arv": "",
-  "specs": [
-   "2 Beds / 1 Bath, 816 Sq Ft",
-   "CBS Construction, Renovation Opportunity",
-   "2 Beds / 2.5 Baths + Loft (Convertible to 3rd Bed), 1,550 Sq Ft",
-   "New Roof & A/C, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 130000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1316-sw-ave-d-belle-glade-fl-33430.jpg"
- },
- {
-  "addr": "6186 Brandon St, Palm Beach Gardens, FL 33418",
-  "city": "Palm Beach Gardens",
-  "county": "Palm Beach",
-  "wholesale": 300000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,553 Sq Ft",
-   "CBS Construction, 1-Car Garage + Golf Cart Garage/Storage Room, Newer"
-  ],
-  "source": "Shark",
-  "ask": 325000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6186-brandon-st-palm-beach-gardens-fl-33418.jpg"
- },
- {
-  "addr": "Jupiter, FL 33478",
-  "city": "Jupiter",
-  "county": "Palm Beach",
-  "wholesale": 600000,
-  "arv": "95k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,900 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 625000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/jupiter-fl-33478.jpg"
  },
  {
   "addr": "238 SW Cherryhill Rd, Port St. Lucie, FL 34953",
@@ -2582,63 +1669,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/38-sw-16th-ave-okeechobee-fl-34974.jpg"
  },
  {
-  "addr": "1010 SE Euclid Lane, Port St. Lucie, FL 34983",
-  "city": "Port St. Lucie",
-  "county": "St. Lucie",
-  "wholesale": 274900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths, 1,698 Sq Ft (10,019 Sq Ft Lot)",
-   "CBS Construction",
-   "3 Beds / 2 Baths, 1,636 Sq Ft (13,068 Sq Ft Lot)",
-   "2-Car Garage"
-  ],
-  "source": "Shark",
-  "ask": 299900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1010-se-euclid-lane-port-st-lucie-fl-34983.jpg"
- },
- {
-  "addr": "400 Peninsula Dr, Fort Pierce, FL 34950",
-  "city": "Fort Pierce",
-  "county": "St. Lucie",
-  "wholesale": 727900,
-  "arv": "",
-  "specs": [
-   "6 Beds / 3 Baths, 3,088 Sq Ft",
-   "CBS Pool Home, Fiberglass Pool, Septic Tank"
-  ],
-  "source": "Shark",
-  "ask": 752900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/400-peninsula-dr-fort-pierce-fl-34950.jpg"
- },
- {
-  "addr": "Fort Pierce, FL 34981",
-  "city": "Fort Pierce",
-  "county": "St. Lucie",
-  "wholesale": 235000,
-  "arv": "365k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,920 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 260000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/fort-pierce-fl-34981.jpg"
- },
- {
-  "addr": "1606 Terrace St, Cocoa, FL 32922",
-  "city": "Cocoa",
-  "county": "Brevard",
-  "wholesale": 139900,
-  "arv": "250,000",
-  "specs": [
-   "3 Beds / 1 Bath, 1,396 Sq Ft",
-   "Single Family Home, Newer Roof, Newer HVAC, 33-Foot-Deep Garage"
-  ],
-  "source": "Shark",
-  "ask": 164900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1606-terrace-st-cocoa-fl-32922.jpg"
- },
- {
   "addr": "1305 26th Ave SW, Vero Beach, FL 32962",
   "city": "Vero Beach",
   "county": "Brevard",
@@ -2659,7 +1689,7 @@
   "wholesale": 175000,
   "arv": "3k",
   "specs": [
-   "3 Bed / 2 Bath · 1,152 Sq Ft"
+   "3 Bed / 2 Bath \u00b7 1,152 Sq Ft"
   ],
   "source": "Investorlift",
   "ask": 200000,
@@ -2692,111 +1722,6 @@
   "source": "Shark",
   "ask": 294990,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1850-25th-ave-vero-beach-fl-32960.jpg"
- },
- {
-  "addr": "4925 12th St, Vero Beach, FL 32966",
-  "city": "Vero Beach",
-  "county": "Brevard",
-  "wholesale": 279900,
-  "arv": "",
-  "specs": [
-   "4 Beds / 3 Baths, 3,578 Sq Ft",
-   "COE 12/11",
-   "4 Beds / 2 Baths, 2,094 Sq Ft",
-   "Oversized Detached Garage/Workshop w/ Conversion Upside, Metal Roof 4"
-  ],
-  "source": "Shark",
-  "ask": 304900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4925-12th-st-vero-beach-fl-32966.jpg"
- },
- {
-  "addr": "1721 Cedarwood Dr, Melbourne, FL 32935",
-  "city": "Melbourne",
-  "county": "Brevard",
-  "wholesale": 150000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath (2nd Bath Plumbing Only, Not Finished), 1,300 Sq Ft",
-   "Single-Story Pool Home, Enclosed Finished Carport, Vacant at Closing"
-  ],
-  "source": "Shark",
-  "ask": 175000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1721-cedarwood-dr-melbourne-fl-32935.jpg"
- },
- {
-  "addr": "1791 Dodge Cir N, Melbourne, FL 32935",
-  "city": "Melbourne",
-  "county": "Brevard",
-  "wholesale": 205000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,420 Sq Ft",
-   "Roof 2021, Vacant"
-  ],
-  "source": "Shark",
-  "ask": 230000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1791-dodge-cir-n-melbourne-fl-32935.jpg"
- },
- {
-  "addr": "542 Birch Ave, SW Palm Bay, FL 32908",
-  "city": "SW Palm Bay",
-  "county": "Brevard",
-  "wholesale": 80000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 1 Bath, 1,046 Sq Ft",
-   "Needs TLC"
-  ],
-  "source": "Shark",
-  "ask": 105000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/542-birch-ave-sw-palm-bay-fl-32908.jpg"
- },
- {
-  "addr": "475 Linda Ln, Melbourne, FL",
-  "city": "Melbourne",
-  "county": "Brevard",
-  "wholesale": 229000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 1,788 Sq Ft (0.38-Acre Lot)",
-   "2-Car Garage, Newer 2024 Roof, Vacant"
-  ],
-  "source": "Shark",
-  "ask": 254000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/475-linda-ln-melbourne-fl.jpg"
- },
- {
-  "addr": "Rockledge, FL 32955",
-  "city": "Rockledge",
-  "county": "Brevard",
-  "wholesale": 189000,
-  "arv": "31k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 214000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/rockledge-fl-32955.jpg"
- },
- {
-  "addr": "Vero Beach, FL 32960",
-  "city": "Vero Beach",
-  "county": "Brevard",
-  "wholesale": 265000,
-  "arv": "4k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 290000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/vero-beach-fl-32960.jpg"
- },
- {
-  "addr": "47 Drennen Rd, Orlando, FL 32806",
-  "city": "Orlando",
-  "county": "Orange",
-  "wholesale": 240000,
-  "arv": "42k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 265000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/47-drennen-rd-orlando-fl-32806.jpg"
  },
  {
   "addr": "1519 Catalpa Ln, Orlando, FL 32806",
@@ -2855,20 +1780,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2234-rutlege-ave-orlando-fl-32817.jpg"
  },
  {
-  "addr": "1033 Columbia St, Orlando, FL 32805",
-  "city": "Orlando",
-  "county": "Orange",
-  "wholesale": 129900,
-  "arv": "210,000",
-  "specs": [
-   "2 Beds / 1 Bath, 676 Sq Ft",
-   "Concrete Single Family Home (Orange County), New Roof (2022), Public"
-  ],
-  "source": "Shark",
-  "ask": 154900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1033-columbia-st-orlando-fl-32805.jpg"
- },
- {
   "addr": "2421 Archer Boulevard, Orlando, FL 32833",
   "city": "Orlando",
   "county": "Orange",
@@ -2883,44 +1794,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2421-archer-boulevard-orlando-fl-32833.jpg"
  },
  {
-  "addr": "MAITLAND 32751",
-  "city": "Maitland",
-  "county": "Orange",
-  "wholesale": 672400,
-  "arv": "672.4k",
-  "specs": [
-   "4 Bed / 3 Bath · 2,676 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 697400,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/maitland-32751.jpg"
- },
- {
-  "addr": "Orlando, FL 32822",
-  "city": "Orlando",
-  "county": "Orange",
-  "wholesale": 285000,
-  "arv": "36k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 310000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/orlando-fl-32822.jpg"
- },
- {
-  "addr": "716 Leonardo Ct, Kissimmee, FL 34758",
-  "city": "Kissimmee",
-  "county": "Osceola",
-  "wholesale": 190000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,851 Sq Ft",
-   "Stucco Single Family Home"
-  ],
-  "source": "Shark",
-  "ask": 215000,
-  "img": ""
- },
- {
   "addr": "2610 Maggiore Cir, Kissimmee, FL 34746",
   "city": "Kissimmee",
   "county": "Osceola",
@@ -2933,20 +1806,6 @@
   "source": "Shark",
   "ask": 430000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2610-maggiore-cir-kissimmee-fl-34746.jpg"
- },
- {
-  "addr": "146 Coquina Key Dr, Ormond Beach, FL 32176",
-  "city": "Ormond Beach",
-  "county": "Volusia",
-  "wholesale": 485000,
-  "arv": "690,000+",
-  "specs": [
-   "4 Beds / 3 Baths",
-   "Single Family Home (5-Min Walk to Beach), Good Overall Condition /"
-  ],
-  "source": "Shark",
-  "ask": 510000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/146-coquina-key-dr-ormond-beach-fl-32176.jpg"
  },
  {
   "addr": "317 S Frankfort Avenue, Deland, FL 32724",
@@ -2991,106 +1850,13 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1213-s-delaware-avenue-deland-fl-32720.jpg"
  },
  {
-  "addr": "Daytona Beach, FL 32114",
-  "city": "Daytona Beach",
-  "county": "Volusia",
-  "wholesale": 64900,
-  "arv": "1k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 89900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/daytona-beach-fl-32114.jpg"
- },
- {
-  "addr": "2103 W 13TH Street, Jacksonville, FL 32209",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 85000,
-  "arv": "190,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,278 Sq Ft",
-   "Brick Single Family Home, Corner Lot, Rehab Needed, Currently Rented at"
-  ],
-  "source": "Shark",
-  "ask": 110000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2103-w-13th-street-jacksonville-fl-32209.jpg"
- },
- {
-  "addr": "3356 Ardisia Rd N, Jacksonville, FL 32209",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 103500,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths",
-   "Single Family Home, Partially Updated (New Plumbing Fixtures, Lighting"
-  ],
-  "source": "Shark",
-  "ask": 128500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/3356-ardisia-rd-n-jacksonville-fl-32209.jpg"
- },
- {
-  "addr": "5874 Stuart Ave, Jacksonville, FL 32254",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 115000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 1,976 Sq Ft",
-   "Concrete / Wood Siding Single Family Home, Shingle Roof, Public Sewer"
-  ],
-  "source": "Shark",
-  "ask": 140000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5874-stuart-ave-jacksonville-fl-32254.jpg"
- },
- {
-  "addr": "1241 Dena St, Jacksonville, FL 32254",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 55000,
-  "arv": "160,000",
-  "specs": [
-   "3 Beds / 1 Bath, 936 Sq Ft",
-   "One-Story Single Family Home (Westside Woodstock), Detached 24 x 30",
-   "3 Beds / 2 Baths, 2,616 Sq Ft",
-   "Built 2006 Block Single Family Home, Slab Foundation, Attached Garage,"
-  ],
-  "source": "Shark",
-  "ask": 80000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1241-dena-st-jacksonville-fl-32254.jpg"
- },
- {
-  "addr": "1387 Black Willow Trl, Altamonte Springs, FL 32714",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 77000,
-  "arv": "215k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 102000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1387-black-willow-trl-altamonte-springs-fl-32714.jpg"
- },
- {
-  "addr": "Jacksonville, FL 32204",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 59900,
-  "arv": "215k",
-  "specs": [
-   "2 Bed / 1 Bath · 736 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 84900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/jacksonville-fl-32204.jpg"
- },
- {
   "addr": "1556 W 32ND Street, Jacksonville, FL 32209",
   "city": "Jacksonville",
   "county": "Duval",
   "wholesale": 75000,
   "arv": "170,000",
   "specs": [
-   "4 Bed / 1 Bath · 1,196 Sq Ft",
+   "4 Bed / 1 Bath \u00b7 1,196 Sq Ft",
    "Corner Lot"
   ],
   "source": "Shark",
@@ -3104,125 +1870,11 @@
   "wholesale": 79900,
   "arv": "175,000",
   "specs": [
-   "3 Bed / 1 Bath · 1,188 Sq Ft"
+   "3 Bed / 1 Bath \u00b7 1,188 Sq Ft"
   ],
   "source": "Shark",
   "ask": 104900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1913-myrtle-avenue-n-jacksonville-fl-32209.jpg"
- },
- {
-  "addr": "JACKSONVILLE 32210",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 240100,
-  "arv": "240.1k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,213 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 265100,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/jacksonville-32210.jpg"
- },
- {
-  "addr": "989 Westgate Dr, Jacksonville, FL 32221",
-  "city": "Jacksonville",
-  "county": "Duval",
-  "wholesale": 124000,
-  "arv": "22k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 149000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/989-westgate-dr-jacksonville-fl-32221.jpg"
- },
- {
-  "addr": "6708 Forbes Rd, Zephyrhills, FL 33540",
-  "city": "Zephyrhills",
-  "county": "Pasco",
-  "wholesale": 194900,
-  "arv": "325,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,449 Sq Ft (0.55-Acre Lot)",
-   "Single Family Home, Renovation & Value-Add Potential"
-  ],
-  "source": "Shark",
-  "ask": 219900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/6708-forbes-rd-zephyrhills-fl-33540.jpg"
- },
- {
-  "addr": "8211 Matthew Dr, New Port Richey, FL 34653",
-  "city": "New Port Richey",
-  "county": "Pasco",
-  "wholesale": 265000,
-  "arv": "",
-  "specs": [
-   "3 Beds / 2 Baths, 1,562 Sq Ft",
-   "Single Family Home, 2-Car Garage, Renovated / Move-In Ready (Updated"
-  ],
-  "source": "Shark",
-  "ask": 290000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/8211-matthew-dr-new-port-richey-fl-34653.jpg"
- },
- {
-  "addr": "Hudson, FL 34667",
-  "city": "Hudson",
-  "county": "Pasco",
-  "wholesale": 506900,
-  "arv": "79k",
-  "specs": [
-   "3 Bed / 3 Bath · 2,380 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 531900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/hudson-fl-34667.jpg"
- },
- {
-  "addr": "4424 W Iowa Ave, Tampa, FL 33616",
-  "city": "Tampa",
-  "county": "Hillsborough",
-  "wholesale": 352000,
-  "arv": "545,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,528 Sq Ft",
-   "Single Family Home (South Tampa), Updated Interior, Newer Roof"
-  ],
-  "source": "Shark",
-  "ask": 377000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4424-w-iowa-ave-tampa-fl-33616.jpg"
- },
- {
-  "addr": "Tampa, FL 33613",
-  "city": "Tampa",
-  "county": "Hillsborough",
-  "wholesale": 341000,
-  "arv": "385k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,717 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 366000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/tampa-fl-33613.jpg"
- },
- {
-  "addr": "Brandon, FL 33510",
-  "city": "Brandon",
-  "county": "Hillsborough",
-  "wholesale": 254900,
-  "arv": "365k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 279900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/brandon-fl-33510.jpg"
- },
- {
-  "addr": "Port Charlotte, FL 33954",
-  "city": "Port Charlotte",
-  "county": "Charlotte",
-  "wholesale": 28000,
-  "arv": "",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 53000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/port-charlotte-fl-33954.jpg"
  },
  {
   "addr": "1025 S Central Ave, Lakeland, FL 33815",
@@ -3237,101 +1889,6 @@
   "source": "Shark",
   "ask": 224900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1025-s-central-ave-lakeland-fl-33815.jpg"
- },
- {
-  "addr": "10 Yrs, Fl",
-  "city": "",
-  "county": "Outros",
-  "wholesale": 669999,
-  "arv": "925,000",
-  "specs": [],
-  "source": "Shark",
-  "ask": 694999,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/10-yrs-fl.jpg"
- },
- {
-  "addr": "4364 Vestawood Ct, Sanford, FL 32773",
-  "city": "Sanford",
-  "county": "Outros",
-  "wholesale": 264990,
-  "arv": "390,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,826 Sq Ft (12,632 Sq Ft Lot)",
-   "Single Family Home, 2-Car Garage, Roof Approx. 17 Yrs, A/C Approx. 2 Yrs,"
-  ],
-  "source": "Shark",
-  "ask": 289990,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/4364-vestawood-ct-sanford-fl-32773.jpg"
- },
- {
-  "addr": "12 Bay Spring Pl, Palm Coast, FL 32137",
-  "city": "Palm Coast",
-  "county": "Outros",
-  "wholesale": 267000,
-  "arv": "",
-  "specs": [
-   "4 Beds / 2 Baths, 2,356 Sq Ft (10,019 Sq Ft Lot)",
-   "Stucco Single Family Home, Slab Foundation, Septic Tank"
-  ],
-  "source": "Shark",
-  "ask": 292000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/12-bay-spring-pl-palm-coast-fl-32137.jpg"
- },
- {
-  "addr": "86452 Sand Hickory Trl, Yulee, FL 32097",
-  "city": "Yulee",
-  "county": "Outros",
-  "wholesale": 140000,
-  "arv": "340,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,549 Sq Ft",
-   "One-Story Single Family Home (Hickory Village), 2-Car Garage, City Water"
-  ],
-  "source": "Shark",
-  "ask": 165000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/86452-sand-hickory-trl-yulee-fl-32097.jpg"
- },
- {
-  "addr": "1510 10th St W, Bradenton, FL 34205",
-  "city": "Bradenton",
-  "county": "Outros",
-  "wholesale": 249990,
-  "arv": "",
-  "specs": [
-   "3 Beds / 3 Baths Total (3 Units — 1/1 Each), 1,480 Sq Ft Combined Living",
-   "Triplex / Multifamily Property"
-  ],
-  "source": "Shark",
-  "ask": 274990,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1510-10th-st-w-bradenton-fl-34205.jpg"
- },
- {
-  "addr": "7952 Bogart Dr, North Fort Myers, FL 33917",
-  "city": "North Fort Myers",
-  "county": "Outros",
-  "wholesale": 89990,
-  "arv": "215,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,350 Sq Ft (Per Tax Records; 11,587 Sq Ft Lot)",
-   "Single Family Home, Built 2007, Detached Garage, Original Roof & A/C,"
-  ],
-  "source": "Shark",
-  "ask": 114990,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/7952-bogart-dr-north-fort-myers-fl-33917.jpg"
- },
- {
-  "addr": "9355 Horizon Dr, Spring Hill, FL 34608",
-  "city": "Spring Hill",
-  "county": "Outros",
-  "wholesale": 169900,
-  "arv": "300,000–$320,000",
-  "specs": [
-   "2 Beds / 2 Baths, 1,542 Sq Ft (0.30-Acre / 13,068 Sq Ft Corner Lot)",
-   "CBS Single Family Home, 2-Car Garage, Newer Garage Door, Architectural"
-  ],
-  "source": "Shark",
-  "ask": 194900,
-  "img": ""
  },
  {
   "addr": "Mexico Beach, FL 32456",
@@ -3356,28 +1913,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/2-car-garage-ceramic-tile-fl.jpg"
  },
  {
-  "addr": "11 Yrs, Rear Fl",
-  "city": "Rear",
-  "county": "Outros",
-  "wholesale": 595000,
-  "arv": "",
-  "specs": [],
-  "source": "Shark",
-  "ask": 620000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/11-yrs-rear-fl.jpg"
- },
- {
-  "addr": "1-Car Garage, Fl",
-  "city": "",
-  "county": "Outros",
-  "wholesale": 319900,
-  "arv": "",
-  "specs": [],
-  "source": "Shark",
-  "ask": 344900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1-car-garage-fl.jpg"
- },
- {
   "addr": "0100, Fl",
   "city": "",
   "county": "Outros",
@@ -3387,19 +1922,6 @@
   "source": "Shark",
   "ask": 315000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/0100-fl.jpg"
- },
- {
-  "addr": "1002 Del Harbour Drive, Delray Beach, FL 33483",
-  "city": "Haines City",
-  "county": "Outros",
-  "wholesale": 209900,
-  "arv": "3k",
-  "specs": [
-   "4 Bed / 2 Bath · 2,292 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 234900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1002-del-harbour-drive-delray-beach-fl-33483.jpg"
  },
  {
   "addr": "5120 E Hopp Ln, Inverness, FL 34452",
@@ -3444,20 +1966,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/3508-se-6th-street-ocala-fl-34471.jpg"
  },
  {
-  "addr": "5762 SE Agnew Rd, Belleview, FL 34420",
-  "city": "Belleview",
-  "county": "Outros",
-  "wholesale": 135900,
-  "arv": "250,000",
-  "specs": [
-   "3 Beds / 2 Baths, 1,940 Sq Ft (14,810 Sq Ft Lot)",
-   "CBS / Stucco Single Family Home (Marion County), Public Sewer"
-  ],
-  "source": "Shark",
-  "ask": 160900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/5762-se-agnew-rd-belleview-fl-34420.jpg"
- },
- {
   "addr": "1 Residential Home, Fl",
   "city": "",
   "county": "Outros",
@@ -3467,244 +1975,5 @@
   "source": "Shark",
   "ask": 284900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/1-residential-home-fl.jpg"
- },
- {
-  "addr": "2-Car Garage, Split Fl",
-  "city": "Split",
-  "county": "Outros",
-  "wholesale": 609700,
-  "arv": "",
-  "specs": [],
-  "source": "Shark",
-  "ask": 634700,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/2-car-garage-split-fl.jpg"
- },
- {
-  "addr": "1-Car Garage, Nice Existing Fl",
-  "city": "Nice Existing",
-  "county": "Outros",
-  "wholesale": 280500,
-  "arv": "",
-  "specs": [],
-  "source": "Shark",
-  "ask": 305500,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/1-car-garage-nice-existing-fl.jpg"
- },
- {
-  "addr": "200/Mo, Fl",
-  "city": "",
-  "county": "Outros",
-  "wholesale": 245000,
-  "arv": "325,000",
-  "specs": [],
-  "source": "Shark",
-  "ask": 270000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/200-mo-fl.jpg"
- },
- {
-  "addr": "917 Oxford St, Longwood, FL 32750",
-  "city": "Longwood",
-  "county": "Outros",
-  "wholesale": 299900,
-  "arv": "450,000",
-  "specs": [
-   "4 Beds / 2 Baths, 1,837 Sq Ft (30,056 Sq Ft Lot)",
-   "CBS / Vinyl Siding Waterfront Single Family Home (Seminole County),"
-  ],
-  "source": "Shark",
-  "ask": 324900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/917-oxford-st-longwood-fl-32750.jpg"
- },
- {
-  "addr": "Spring Hill, FL 34608",
-  "city": "Spring Hill",
-  "county": "Outros",
-  "wholesale": 225000,
-  "arv": "33k",
-  "specs": [
-   "2 Bed / 2 Bath · 1,443 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 250000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/spring-hill-fl-34608.jpg"
- },
- {
-  "addr": "Gibsonton, FL 33534",
-  "city": "Gibsonton",
-  "county": "Outros",
-  "wholesale": 416700,
-  "arv": "52k",
-  "specs": [
-   "2 Bed / 1 Bath · 1,256 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 441700,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/gibsonton-fl-33534.jpg"
- },
- {
-  "addr": "Marion Oaks, FL 34473",
-  "city": "Marion Oaks",
-  "county": "Outros",
-  "wholesale": 235000,
-  "arv": "295k",
-  "specs": [
-   "4 Bed / 2 Bath · 1,828 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 260000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/marion-oaks-fl-34473.jpg"
- },
- {
-  "addr": "Holiday, FL 34691",
-  "city": "Holiday",
-  "county": "Outros",
-  "wholesale": 175000,
-  "arv": "26k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 200000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/holiday-fl-34691.jpg"
- },
- {
-  "addr": "St. Petersburg, FL 33712",
-  "city": "St. Petersburg",
-  "county": "Outros",
-  "wholesale": 135000,
-  "arv": "26k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 160000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/st-petersburg-fl-33712.jpg"
- },
- {
-  "addr": "Palm Coast, FL 32137",
-  "city": "Palm Coast",
-  "county": "Outros",
-  "wholesale": 230000,
-  "arv": "33k",
-  "specs": [
-   "4 Bed / 2 Bath · 1,749 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 255000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/palm-coast-fl-32137.jpg"
- },
- {
-  "addr": "209 Pineland St, Perry, FL 32348",
-  "city": "Perry",
-  "county": "Outros",
-  "wholesale": 190000,
-  "arv": "31k",
-  "specs": [
-   "4 Bed / 2 Bath · 2,108 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 215000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/209-pineland-st-perry-fl-32348.jpg"
- },
- {
-  "addr": "Pensacola, FL 32501",
-  "city": "Pensacola",
-  "county": "Outros",
-  "wholesale": 170000,
-  "arv": "22k",
-  "specs": [
-   "4 Bed / 1 Bath · 1,108 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 195000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/pensacola-fl-32501.jpg"
- },
- {
-  "addr": "Ocala, FL 34473",
-  "city": "Ocala",
-  "county": "Outros",
-  "wholesale": 177000,
-  "arv": "245k",
-  "specs": [
-   "3 Bed / 2 Bath · 1,596 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 202000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/ocala-fl-34473.jpg"
- },
- {
-  "addr": "Pace, FL 32571",
-  "city": "Pace",
-  "county": "Outros",
-  "wholesale": 334900,
-  "arv": "475k",
-  "specs": [
-   "3 Bed / 3 Bath · 2,564 Sq Ft"
-  ],
-  "source": "Investorlift",
-  "ask": 359900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/pace-fl-32571.jpg"
- },
- {
-  "addr": "Middleburg, FL 32068",
-  "city": "Middleburg",
-  "county": "Outros",
-  "wholesale": 159000,
-  "arv": "3k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 184000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/middleburg-fl-32068.jpg"
- },
- {
-  "addr": "102 W North Bay, Tampa, FL 33603",
-  "city": "Sarasota",
-  "county": "Outros",
-  "wholesale": 745000,
-  "arv": "",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 770000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/102-w-north-bay-tampa-fl-33603.jpg"
- },
- {
-  "addr": "600 Rinehart Rd, Lake Mary, FL 32746",
-  "city": "Lake Butler",
-  "county": "Outros",
-  "wholesale": 255000,
-  "arv": "39k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 280000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/600-rinehart-rd-lake-mary-fl-32746.jpg"
- },
- {
-  "addr": "Perry, FL 32348",
-  "city": "Perry",
-  "county": "Outros",
-  "wholesale": 35000,
-  "arv": "12k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 60000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/perry-fl-32348.jpg"
- },
- {
-  "addr": "442 E Springtree Way, Lake Mary, FL 32746",
-  "city": "Lake Mary",
-  "county": "Outros",
-  "wholesale": 279900,
-  "arv": "385k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 304900,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/442-e-springtree-way-lake-mary-fl-32746.jpg"
- },
- {
-  "addr": "Fountain, FL 32438",
-  "city": "Fountain",
-  "county": "Outros",
-  "wholesale": 75000,
-  "arv": "165k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 100000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/fountain-fl-32438.jpg"
  }
 ]
