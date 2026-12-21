@@ -808,20 +808,6 @@
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/950-arizona-ave-fort-lauderdale-fl-33312.jpg"
  },
  {
-  "addr": "11201 NW 14th St, Plantation, FL 33323",
-  "city": "Plantation",
-  "county": "Broward",
-  "wholesale": 1850000,
-  "arv": "",
-  "specs": [
-   "5 Beds / 4.5 Baths, 5,004 Sq Ft (0.95 Acres / 7,118 Sq Ft Total)",
-   "Built 1996, Single-Story Custom CBS Home (Singh Plat Gated Community),"
-  ],
-  "source": "Shark",
-  "ask": 1940000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/11201-nw-14th-st-plantation-fl-33323.jpg"
- },
- {
   "addr": "7341 Polk St, Hollywood, FL 33024",
   "city": "Hollywood",
   "county": "Broward",
@@ -1020,6 +1006,20 @@
   "source": "Shark",
   "ask": 294900,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/440-nw-15th-ave-fort-lauderdale-fl-33311.jpg"
+ },
+ {
+  "addr": "11201 NW 14th St, Plantation, FL 33323",
+  "city": "Plantation",
+  "county": "Broward",
+  "wholesale": 1660000,
+  "arv": "",
+  "specs": [
+   "5 Beds / 4.5 Baths (4 Full / 1 Half), 5,004 Sq Ft Living / 7,118 Sq Ft",
+   "One-Story Custom CBS Single Family Pool Home (Gated Community – Singh"
+  ],
+  "source": "Shark",
+  "ask": 1750000,
+  "img": "https://investmentbico.github.io/pcr-deals/images/listings/11201-nw-14th-st-plantation-fl-33323.jpg"
  },
  {
   "addr": "7813 Kimberly Blvd, North Lauderdale, FL 33068",
@@ -2968,38 +2968,5 @@
   "source": "Investorlift",
   "ask": 184000,
   "img": "https://investmentbico.github.io/pcr-deals/images/listings/middleburg-fl-32068.jpg"
- },
- {
-  "addr": "102 W North Bay, Tampa, FL 33603",
-  "city": "Sarasota",
-  "county": "Outros",
-  "wholesale": 745000,
-  "arv": "",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 770000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/102-w-north-bay-tampa-fl-33603.jpg"
- },
- {
-  "addr": "600 Rinehart Rd, Lake Mary, FL 32746",
-  "city": "Lake Butler",
-  "county": "Outros",
-  "wholesale": 255000,
-  "arv": "39k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 280000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/600-rinehart-rd-lake-mary-fl-32746.jpg"
- },
- {
-  "addr": "Perry, FL 32348",
-  "city": "Perry",
-  "county": "Outros",
-  "wholesale": 35000,
-  "arv": "12k",
-  "specs": [],
-  "source": "Investorlift",
-  "ask": 60000,
-  "img": "https://investmentbico.github.io/pcr-deals/images/listings/perry-fl-32348.jpg"
  }
 ]
